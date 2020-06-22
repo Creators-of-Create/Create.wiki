@@ -1,0 +1,1 @@
+The **Handheld Worldshaper** is a more advanced version of the **Handheld Blockzapper** that is available only in Creative mode.
