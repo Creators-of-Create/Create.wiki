@@ -102,10 +102,7 @@ In addition to the ID items can have a tag too, while the ID (identifier) must b
 
 So each item has one unique ID, but can has from none to many tags.
 
-![Imgur](https://imgur.com/i6V8oSg.png)
-![Imgur](https://imgur.com/O8eUY5v.png)
-![Imgur](https://imgur.com/TcFxfXe.png)
-![Imgur](https://imgur.com/8T9cdaH.png)
+![Imgur](https://imgur.com/li1YJYK.png)
 
 *These examples shows you that every item has a unique ID and the same tag.*
 
