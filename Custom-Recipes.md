@@ -1,4 +1,4 @@
-Create uses the JSON recipe format introduced first in Minecraft 1.13. You can customize Creates recipes by using your own data pack to fit your needs. Whether you are a pack-maker or a casual player just wanting to add new options, this article will guide you through the basics of data packs, openloader (a mod by Darkhax) and CraftTweaker (a mod by Jared) to cover all your needs of changing recipes.
+Create uses the JSON recipe format introduced first in Minecraft 1.13. You can change Creates recipes by using your own data pack to fit your needs. Whether you are a pack-maker or a casual player just wanting to add new options, this article will guide you through the basics of data packs, openloader (a mod by Darkhax) and CraftTweaker (a mod by Jared) to cover all your needs of changing recipes.
 
 ## What is a data pack?
 
@@ -49,7 +49,7 @@ A full setup with these steps can be found [here](https://github.com/LordGrimmau
 
 ## Adding a recipe
 
-Recipes are written in JSON. Examples of recipes can be found in the [Create Github](https://github.com/Creators-of-Create/Create/tree/master/src/main/resources/data/create/recipes), these might help as orientation.
+Recipes are written in JSON. Examples of recipes can be found in the [Create Github](https://github.com/Creators-of-Create/Create/tree/mc1.15/dev/src/main/resources/data/create/recipes), these might help as orientation.
 
 To start, add a new JSON file to the recipe folder (same naming conventions as for the data pack name, file extension is *.json*) in which the recipe will be added. There has to be one JSON file per added recipe.
 
@@ -102,10 +102,7 @@ In addition to the ID items can have a tag too, while the ID (identifier) must b
 
 So each item has one unique ID, but can has from none to many tags.
 
-![Imgur](https://imgur.com/i6V8oSg.png)
-![Imgur](https://imgur.com/O8eUY5v.png)
-![Imgur](https://imgur.com/TcFxfXe.png)
-![Imgur](https://imgur.com/8T9cdaH.png)
+![Imgur](https://imgur.com/li1YJYK.png)
 
 *These examples shows you that every item has a unique ID and the same tag.*
 
