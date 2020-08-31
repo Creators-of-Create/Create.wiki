@@ -38,7 +38,7 @@ Millstones and Crushing Wheels share many functions, and typically apply the sam
 | 1 Diamond Horse Armor | | 1 Diamond <br> 3 additional Diamonds (10% chance each) <br> 2 Leather (50% chance each) <br> 2 String (25% chance each)
 | 1 Diamond Ore | | 2 Diamonds <br> 1 additional Diamond (25% chance) <br> 1 Cobblestone (12% chance) |
 | 1 Emerald Ore | | 2 Emeralds <br> 1 additional Emerald (25% chance) <br> 1 Cobblestone (12% chance) |
-| 1 Glowstone | 3 Glowstone Dust <br> 1 additional Glowstone Dust (50% chance) |
+| 1 Glowstone | | 3 Glowstone Dust <br> 1 additional Glowstone Dust (50% chance) |
 | 1 Golden Horse Armor | | 2 [Gold Ingots](Gold) <br> 2 additional Gold Ingots (50% chance each) <br> 8 [Gold Nuggets](Gold) (25% chance each) 2 Leather (50% chance each) <br> 2 String (25% chance each)
 | 1 [Gold Ore](Gold) | 1 [Crushed Gold Ore](Gold) | 1 Crushed Gold Ore <br> 2 additional Crushed Gold Ore (30% chance each) <br> 1 Cobblestone (12% chance) |
 | 1 Gravel | 1 Flint | 1 Sand <br> 1 Flint (20% chance) <br> 1 Clay Ball (10% chance) |
