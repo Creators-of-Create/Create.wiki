@@ -18,3 +18,7 @@ In addition to the recipes available to the vanilla Stonecutter, the saw can pro
 ## Chopping
 
 When placed with the blade facing horizontally, the Mechanical Saw will cut blocks and entities in the world. If the blade comes into contact with a tree, the Saw will attempt to cut down the entire tree. This will take effect if the Saw manages to separate the tree from the ground, and as such a single Saw typically cannot cut down a large spruce or jungle tree or a dark oak tree.
+
+## Pushing and damaging entities
+
+A Mechanical Saw does damage to any entities that come in contact with the spinning blade. In addition, like the [[Mechanical Drill]] and the [[Mechanical Plough]], a Mechanical Saw on a contraption can push players, mobs, and other entities.
