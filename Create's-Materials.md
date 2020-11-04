@@ -10,7 +10,7 @@ While some of them have few uses within Create itself at the moment, they are st
 
 ### Other Materials
 ![](https://i.imgur.com/zvBtSLn.jpg)
-* **Polished Rose Quartz**, made from using Sand Paper on craft-able Rose Quartz. Can be made into [Gilded Quartz Tools](Gilded-Quartz-Toolset) and Chromatic Compound.
+* **Polished Rose Quartz**, made from using Sand Paper on craft-able Rose Quartz. Can be crafted into [[Electron Tubes|Crafting Components]] or [[mixed|Mechanical Mixer]] into Chromatic Compound.
 * **Chromatic Compound**, a higher tier ingredient which can transform into Shadow Steel or Refined Radiance through special in-world processing.
-* **Shadow Steel** is created when Chromatic Compound falls into the void. Right now it can be used for [Shadow Steel Tools](Shadow-Steel-Toolset) only, but will serve as an entry-point to high-tech modules in future versions.
+* **Shadow Steel** is created when Chromatic Compound falls into the void. Right now it has no purpose, but it will serve as an entry-point to high-tech modules in future versions.
 * **Refined Radiance** is created when Chromatic Compound absorbed enough light sources around it, or has been dropped into the light of a beacon beam. It can be used for crafting a variety of [[Curiosities|Create Curiosities]].
