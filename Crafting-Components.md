@@ -3,7 +3,7 @@ The **Electron Tube**, the **Integrated Circuit**, the **Propellor**, the **Whis
 ## Usage
 
 ### Electron Tube
-The Electron Tube is used in the crafting recipes for several advanced components, including [Mechanical Crafters](Mechanical-Crafter) and [Funnels](Funnel).
+The Electron Tube is used in the crafting recipes for several advanced components, including [Mechanical Crafters](Mechanical-Crafter), [Funnels](Funnel), and [Extractors](Extractor).
 
 ### Integrated Circuit
 The Integrated Circuit is used solely in the crafting recipe for the [[Rotation Speed Controller]].
