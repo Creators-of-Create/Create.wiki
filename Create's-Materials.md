@@ -9,7 +9,6 @@ While some of them have few uses within Create itself at the moment, they are st
 * **[[Brass]]**, used in Brass Casing and more advanced kinetic blocks. Entry-point to the logistical components.
 
 ### Other Materials
-![](https://i.imgur.com/zvBtSLn.jpg)
 * **Polished Rose Quartz**, made from using Sand Paper on craft-able Rose Quartz. Can be crafted into [[Electron Tubes|Crafting Components]] or [[mixed|Mechanical Mixer]] into Chromatic Compound.
 * **Chromatic Compound**, a higher tier ingredient which can transform into Shadow Steel or Refined Radiance through special in-world processing.
 * **Shadow Steel** is created when Chromatic Compound falls into the void. Right now it has no purpose, but it will serve as an entry-point to high-tech modules in future versions.
