@@ -27,10 +27,17 @@ Many methods of renewably obtaining resources begin with a cobblestone generator
 
 ## Non-renewable items in Create
 The following items are not renewable in Create or vanilla:
-* [[Brass]] (not present in vanilla Minecraft)
-* [[Copper]] (not present in vanilla Minecraft)
+* All ore blocks
+* Beacons
+* [[Brass]]
+* Cobwebs
+* [[Copper]]
 * Diamonds
-* Horse Armor (non-Leather)
-* Scoria (not present in vanilla Minecraft)
+* Enchanted Golden Apples
+* Iron/Golden/Diamond Horse Armor
+* Netherrack
+* Scoria
+* Shulker Boxes
+* Sponges
 * Soul sand
-* [[Zinc]] (not present in vanilla Minecraft)
+* [[Zinc]]
