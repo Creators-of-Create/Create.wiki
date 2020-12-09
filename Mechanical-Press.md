@@ -38,13 +38,13 @@ The Press will automatically process any valid recipe it detects inside the Basi
 | 4 Diorite | 4 Polished Diorite |
 | 4 Dolomite | 4 Polished Dolomite |
 | 4 End Stone | 1 End Stone Bricks |
-| 4 Gabbro | 1 Polished Gabbro |
+| 4 Gabbro | 4 Polished Gabbro |
 | 4 Glowstone Dust | 1 Glowstone |
-| 4 Granite | 1 Polished Granite |
+| 4 Granite | 4 Polished Granite |
 | 4 Honey Bottles | 4 Glass Bottles<br>1 Honey Block |
 | 4 Honeycomb | 1 Honeycomb Block |
 | 4 Iron Ingots | 1 Iron Trapdoor |
-| 4 Limestone | 1 Polished Limestone |
+| 4 Limestone | 4 Polished Limestone |
 | 4 Logs (any type) | 3 Wood (same type) |
 | 4 Magma Cream | 1 Magma Block |
 | 4 Nether Bricks | 1 Nether Bricks (block) |
@@ -57,7 +57,7 @@ The Press will automatically process any valid recipe it detects inside the Basi
 | 4 Red Sandstone | 1 Cut Red Sandstone |
 | 4 Sand | 1 Sandstone |
 | 4 Sandstone | 1 Cut Sandstone |
-| 4 Scoria | 1 Polished Scoria |
+| 4 Scoria | 4 Polished Scoria |
 | 4 Snowballs | 1 Snow Block |
 | 4 Stone | 1 Stone Bricks |
 | 4 String | 1 White Wool |
