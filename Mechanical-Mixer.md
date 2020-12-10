@@ -1,3 +1,7 @@
+Stress requirement: **4 SU** per RPM
+
+Speed requirement: **32 RPM**
+
 The Mechanical Mixer applies **shapeless crafting** to ingredients. It requires a [[Basin]] one space underneath it to work, and will automatically process the Basin's ingredients as soon as they make a valid recipe.
 
 The mixer is powered by an internal [[cogwheel|Generate-and-Convey#cogwheel]], and will behave as one to any adjacent components, relaying and reversing rotation sideways.
