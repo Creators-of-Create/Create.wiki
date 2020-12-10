@@ -1,4 +1,5 @@
 Stress requirement: **2 SU** per RPM (as component)
+
 Stress capacity: **32 SU** per RPM at 16 RPM (as generator)
 
 The Encased Fan is a mechanical component added by Create that functions as a tool for moving entities and items, as a generator, and as an essential component for bulk washing, bulk smelting, and bulk smoking.
