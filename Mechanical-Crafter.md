@@ -1,3 +1,5 @@
+Stress requirement: **2 SU** per RPM for each unit
+
 Mechanical Crafters are contraptions capable of automatically crafting items.
 
 ## Crafting
