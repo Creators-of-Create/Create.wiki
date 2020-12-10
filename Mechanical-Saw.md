@@ -1,3 +1,5 @@
+Stress requirement: **4 SU** per RPM
+
 The Mechanical Saw is a kinetic component intended to automate stonecutting and tree farming. It also deals damage to any mobs with which it comes into contact.
 
 Mechanical Saws are powered by an internal [[shaft|Generate-and-Convey#Shaft]], accessed from two opposite sides. Much like shafts, Saws will relay [[rotation|The-Basics-of-Rotation-in-Create]] along their axis.
