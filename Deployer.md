@@ -1,3 +1,5 @@
+Stress requirement: **4 SU** per RPM
+
 _Punches_, _Uses_, and _Activates_. This machine will try to _imitate_ a _player_ as a best as it can. _Takes_ and _Deposits_ _items_ into an adjacent _Inventory_. Can be assigned an item-stack as a _filter_.
 
 ![](https://i.imgur.com/DHKEtuO.jpg)
