@@ -1,3 +1,5 @@
+Stress requirement: **4 SU** per RPM
+
 The Mechanical Drill is a mechanical component that breaks blocks in the space in front of it. It also deals damage to any mobs with which it comes into contact. A Drill can function either in place or on a [[moving contraption|Moving Contraptions]].
 
 ## Breaking blocks
