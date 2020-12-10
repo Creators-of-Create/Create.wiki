@@ -1,3 +1,5 @@
+Stress requirement: **8 SU** per RPM
+
 The Mechanical Press is one of the earliest and most important machines in Create. It is used to either press or compact ingredients underneath it.
 
 Its primary use is to press [[Ingots into Plates|Create's-Materials]], used extensively in machine recipes, such as [[Casings|Casing]].
