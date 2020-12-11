@@ -1,6 +1,23 @@
+> Cogwheel: Relays Rotation in a straight line, and to adjacent Cogwheels.
+
+> Large Cogwheel: A larger version of the Cogwheel, allowing for change in Rotation Speed when connected to its smaller Counterpart.
+
 The **cogwheel** is a basic mechanical component in Create that relays rotation. When two cogwheels are adjacent, if [rotational force](The-Basics-of-Rotation-in-Create) is provided to either cogwheel, this force will also be provided to the other cogwheel.
 
 The **large cogwheel** is a larger variant of the cogwheel that can relay rotation around corners and power [[Rotation Speed Controllers|Rotation Speed Controller]].
+
+## Obtaining
+### Obtaining Cogwheels
+Cogwheels can be created through the following methods:
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786932388713594880/unknown.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>8 Wooden Buttons (any type) | 8 Cogwheels |
+
+### Obtaining Large Cogwheels
+Large Cogwheels can be created through the following methods:
+| Method | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786931980775718932/unknown.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>4 Planks (any type)<br>4 Wooden Buttons (any type) | 2 Large Cogwheels |
 
 ## Usage
 
