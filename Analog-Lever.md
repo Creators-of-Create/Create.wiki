@@ -1,3 +1,5 @@
+> A lever with more precise control over its emitted signal strength.
+
 Analog Levers are an alternative to vanilla levers, instead able to output any redstone signal strength from 0 to 15.
 
 ## Crafting
