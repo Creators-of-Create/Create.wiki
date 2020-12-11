@@ -1,6 +1,6 @@
-Stress requirement: **4 SU** per RPM
+> Punches, Uses, and Activates. This machine will try to imitate a player as much as possible. Can Takes and Deposits items into an adjacent Inventory. Can be assigned an item-stack as a filter.<br>When Rotated: Extends its arm and activates in the block space 2m ahead of itself.<br>R-Clicked with Wrench: Toggles punch mode. In punch mode, the Deployer will attempt to use its item to break blocks and hurt entities.
 
-_Punches_, _Uses_, and _Activates_. This machine will try to _imitate_ a _player_ as a best as it can. _Takes_ and _Deposits_ _items_ into an adjacent _Inventory_. Can be assigned an item-stack as a _filter_.
+Stress requirement: **4 SU** per RPM
 
 ![](https://i.imgur.com/DHKEtuO.jpg)
 
