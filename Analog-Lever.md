@@ -1,10 +1,10 @@
-> A lever with more precise control over its emitted signal strength.
+> Analog Lever: A lever with more precise control over its emitted signal strength.
 
 Analog Levers are an alternative to vanilla levers, instead able to output any redstone signal strength from 0 to 15.
 
 
 ## Obtaining
-Analog Levers cannot be found naturally in the world but can be created through the following methods:
+Analog Levers can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
 | <img src="https://i.imgur.com/jGuznzF.png" width="250"> | **Crafting:**<br>1 [[Andesite Casing]]<br>1 Stick | 1 Analog Lever |
