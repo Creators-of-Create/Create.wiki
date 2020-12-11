@@ -1,7 +1,7 @@
 Belt observers are a redstone based component capable of detecting and ejecting items on [Mechanical Belts](Mechanical-Belt).
 
 ## Obtaining
-Belt Observers cannot be found naturally in the world but can be created through the following methods:
+Belt Observers can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
 | <img src="https://i.imgur.com/aRaEZXO.png" width="250"> | **Crafting:**<br>1 [[Brass Casing]]<br>1 [Iron Ingot](Iron)<br>1 Observer<br> 1 Redstone Dust | 1 Belt Observer |
