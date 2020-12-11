@@ -6,7 +6,7 @@ Crushing Wheels are a more advanced equivalent of the [[Millstone]], capable of 
 Crushing Wheels can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786948309252046858/unknown.png" width="250"> | **[Mechanical Crafting](Mechanical-Crafter):**<br>16 [[Andesite Alloy]]<br>4 Wooden Planks (any type)<br> 1 Stone Variant (any type) | 1 Andesite Alloy |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786948309252046858/unknown.png" width="250"> | **[Mechanical Crafting](Mechanical-Crafter):**<br>16 [[Andesite Alloy]]<br>4 Wooden Planks (any type)<br> 1 Stone Variant (any type) | 2 Crushing Wheels |
 
 ## Usage
 Crushing wheels apply [crushing recipes](https://github.com/Creators-of-Create/Create/wiki/Crushing-&-Milling-Recipes) to items inputted from the top.
