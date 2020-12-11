@@ -1,7 +1,7 @@
 **Andesite Alloy** is a material used in [[Andesite Casing]] and simple kinetic blocks, which serves as an entry-point to the mechanical components of Create. Among its many functions, it is an essential ingredient for crafting [Shafts](Shaft) and both regular and large [Cogwheels](Cogwheel).
 
 ## Obtaining
-Andesite Alloy cannot be found naturally in the world but can be created through the following methods:
+Andesite Alloy can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
 | <img src="https://cdn.discordapp.com/attachments/701916216138137671/786934071061774356/unknown.png" width="250"> | **Crafting:**<br>2 Andesite<br>2 [Iron Nuggets](Iron) | 1 Andesite Alloy |
