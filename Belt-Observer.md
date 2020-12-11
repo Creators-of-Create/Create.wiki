@@ -4,7 +4,7 @@ Belt observers are a redstone based component capable of detecting and ejecting 
 Belt Observers cannot be found naturally in the world but can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/aRaEZXO.png" width="400"> | **Crafting:**<br>1 [[Brass Casing]]<br>1 [Iron Ingot](Iron)<br>1 Observer<br> 1 Redstone Dust | 1 Belt Observer |
+| <img src="https://i.imgur.com/aRaEZXO.png" width="250"> | **Crafting:**<br>1 [[Brass Casing]]<br>1 [Iron Ingot](Iron)<br>1 Observer<br> 1 Redstone Dust | 1 Belt Observer |
 
 ## Usage
 Belt observers must be placed next to a non-angled belt. Belt observers are incompatible with belt sections that have embedded shafts, but are compatible with belt sections reinforced with [[Brass Casing]].
