@@ -32,7 +32,7 @@ Brass Nuggets can be created through the following methods:
 | Image Not Available | **[Mixing](Mechanical-Mixer):**<br>1 [Copper Nugget](Copper) <br> 1 [Zinc Nugget](Zinc) <br> 1 Blaze Rod (Catalyst) | 2 Brass Nuggets <br> 1 Blaze Rod (Catalyst; 97% chance of returning) |
 
 ### Obtaining Brass Sheets
-Brass Sheets cannot be found naturally in the world but can be created through the following methods:
+Brass Sheets can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786945494131408906/unknown.png" width="250"> | **[Pressing](Mechanical Press):**<br>1 Brass Ingot | 1 Brass Sheet |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786945494131408906/unknown.png" width="250"> | **[Pressing](Mechanical-Press):**<br>1 Brass Ingot | 1 Brass Sheet |
