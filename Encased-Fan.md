@@ -14,6 +14,7 @@ When the air flow of an Encased Fan passes through [water](http://minecraft.game
 * **Bulk Washing:** an air flow containing water will apply [bulk washing recipes](Bulk-Washing-Recipes).
 * **Bulk Smelting:** an air flow containing lava will apply any smelting recipe that can be applied in a [Furnace](http://minecraft.gamepedia.com/Furnace) but not a [Smoker](http://minecraft.gamepedia.com/Smoker).
 * **Bulk Smoking:** an air flow containing fire or a Campfire will apply any recipe that can be applied in a Smoker.
+
 These recipes can be applied to items either in the world or on a [[Mechanical Belt]].
 
 **Warning:** passing incompatible items through bulk smelting, such as your tools or smoking recipes, will **incinerate** them. This can be disastrous if you're not careful, or useful for quick item disposal. Filters can help control which items get extracted to be bulk smelted.
