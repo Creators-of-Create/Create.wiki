@@ -12,16 +12,16 @@ Crushed Brass can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
 | <img src="https://cdn.discordapp.com/attachments/701916216138137671/786940459791417394/unknown.png" width="250"> | **[Crushing](Crushing-Wheels):**<br>1 Block of Brass | 5 Crushed Brass |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786940535112859729/unknown.png" width="250"> | **[Mixing](Mechanical-Mixer):**<br>1 [Crushed Copper](Copper) <br> 1 [Crushed Zinc](Zinc) <br> 1 Blaze Rod (Catalyst) | 2 Crushed Brass <br> 1 Blaze Rod (Catalyst; 93% chance of returning) |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786940535112859729/unknown.png" width="250"> | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Crushed Copper](Copper) <br> 1 [Crushed Zinc](Zinc) | 2 Crushed Brass |
 
 ### Obtaining Brass Ingots
 Brass Ingots can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
 | <img src="https://cdn.discordapp.com/attachments/701916216138137671/786941487194701844/unknown.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Brass Nuggets | 1 Brass Ingot |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786942405219844156/unknown.png" width="250"> | **Smelting, Blasting, or [Bulk Smelting](Encased-Fan):**<br>1 Crushed Brass | 1 Brass Ingot |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786942405219844156/unknown.png" width="250"> | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Crushed Brass | 1 Brass Ingot |
 | <img src="https://cdn.discordapp.com/attachments/701916216138137671/786942921978281994/unknown.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Brass Block | 9 Brass Ingots |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786943411248562197/unknown.png" width="250"> | **[Mixing](Mechanical-Mixer):**<br>1 [Copper Ingot](Copper)<br>1 [Zinc Bar](Zinc)<br>1 Blaze Powder | 2 Brass Ingots |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786943411248562197/unknown.png" width="250"> | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Copper Ingot](Copper)<br>1 [Zinc Bar](Zinc)<br>1 Blaze Powder | 2 Brass Ingots |
 
 ### Obtaining Brass Nuggets
 Brass Nuggets can be created through the following methods:
@@ -29,7 +29,6 @@ Brass Nuggets can be created through the following methods:
 | ------------- | ------------- | ------------- |
 | <img src="https://cdn.discordapp.com/attachments/701916216138137671/786944170202759187/unknown.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Brass Ingot | 9 Brass Nuggets |
 | <img src="https://cdn.discordapp.com/attachments/701916216138137671/786944615470858310/unknown.png" width="250"> | **[Bulk Washing](Encased-Fan):**<br>1 Crushed Brass | 10 Brass Nuggets <br> 5 additional Brass Nuggets (50% chance each) |
-| Image Not Available | **[Mixing](Mechanical-Mixer):**<br>1 [Copper Nugget](Copper) <br> 1 [Zinc Nugget](Zinc) <br> 1 Blaze Rod (Catalyst) | 2 Brass Nuggets <br> 1 Blaze Rod (Catalyst; 97% chance of returning) |
 
 ### Obtaining Brass Sheets
 Brass Sheets can be created through the following methods:
