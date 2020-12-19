@@ -2,13 +2,13 @@
 
 ## Obtaining
 ### Obtaining Blocks of Iron
-Blocks of iron cannot be found naturally in the world but can be created through the following methods:
+Blocks of iron can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
 | Crafting <br> [Compacting](Mechanical-Press) | 9 Iron Ingots | 1 Block of Iron |
 
 ### Obtaining Crushed Iron Ore
-Crushed iron ore cannot be found naturally in the world but can be created through the following methods:
+Crushed iron ore can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
 | [Crushing](Crushing-Wheels) | 1 Iron Ore | 1 Crushed Iron Ore <br> 2 additional Crushed Iron Ore (30% chance each) <br> 1 [[Cobblestone]] (12% chance) |
@@ -36,7 +36,7 @@ Iron nuggets can be found in loot chests or created through the following method
 Iron ore generates in underground veins throughout the world. It cannot be created through any method.
 
 ### Obtaining Iron Sheets
-Iron sheets cannot be found naturally in the world but can be created through the following methods:
+Iron sheets can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
 | [Pressing](Mechanical-Press) | 1 Iron Ingot | 1 Iron Sheet |
