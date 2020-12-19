@@ -1,6 +1,15 @@
-The **Portable Storage Interface** (PSI) is an advanced mechanical component that functions in conjunction with a stationary [[Transposer]] to move items onto or off of [[Moving Contraptions]] on [Mechanical Pistons](Mechanical-Piston), [Minecarts](Minecart), [Rope Pulleys](Rope-Pulley), [Mechanical Bearings](Mechanical-Bearing), and [Clockwork Bearings](Clockwork-Bearing).
+> Portable Storage Interface: A portable interchange point for moving items to and from a structure moved by a piston, bearing, minecart, or pulley. Two meeting interfaces have to face each other and be spaced 1-2 blocks apart.<br>
+While Moving: Interacts with stationary portable storage interfaces to transfer items to and from the contraption. Components inserting into or extracting from the Stationary Interface will interact with the inventories on the contraption directly. The structure will briefly stall as items are exchanged.<br>
+When Powered by Redstone: Disengages any active connection immediately.
+
+The **Portable Storage Interface** (PSI) is an advanced mechanical component that functions to move items onto or off of [[Moving Contraptions]] on [Mechanical Pistons](Mechanical-Piston), [Minecarts](Minecart), [Rope Pulleys](Rope-Pulley), and [Bearings](Bearing).
+
+## Obtaining
+Portable Storage Interfaces can be created through the following methods:
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/789941466566754314/unknown.png" width="250"> | **Crafting:**<br>1 [Andesite Funnel](Funnel)<br>1 [Brass Casing](Casing) | 1 Portable Storage Interface |
 
 ## Usage
-
 ### Loading and unloading
-A Portable Storage Interface functions only when on a moving structure, and can only interact with stationary transposers. When the conveyor end of the PSI comes into contact with either end of a stationary transposer, the contraption the PSI is on will stall in place for as long as there are items to move through the transposer. The direction of the transposer determines whether items will be loaded or unloaded, and while a [[filter]] cannot be placed on a PSI, one can be placed on the transposer, and will function normally.
+When a PSI on a moving contraption faces a stationary PSI with one or two block spaces in between, the contraption will briefly stall and allow components interacting with the stationary PSI to directly interact with items in the contraption inventory.
