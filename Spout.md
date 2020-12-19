@@ -2,7 +2,7 @@
 Fluid Transfer: When a fluid container item such as a bucket or bottle is placed underneath, the spout will attempt to refill it with its own stored fluid.<br>
 Fluid Automation: The spout placed above a belt or a depot will react automatically with a fluid container item that passes underneath it.
 
-The **Spout** is an item used in fluid logistics to apply filling recipes.
+The **Spout** is an item used in fluid logistics to apply filling recipes. It functions as the reverse of the [[Item Drain]].
 
 ## Obtaining
 Spouts can be created through the following methods:
