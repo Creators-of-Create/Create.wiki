@@ -14,8 +14,8 @@ In addition to the recipes available to the vanilla Stonecutter, the saw can pro
 | Input  | Output |
 | ------------- | ------------- |
 | 1 [[Andesite Alloy]] | 6 [Shafts](Shaft)  |
-| 1 Log (any type) | 1 Stripped Log (matching type) |
-| 1 Stripped Log (any type) | 5 Planks (matching type) |
+| 1 Log or Stem (any type) | 1 Stripped Log or Stem (matching type) |
+| 1 Stripped Log or Stem (any type) | 5 Planks (matching type) |
 
 ## Chopping
 
