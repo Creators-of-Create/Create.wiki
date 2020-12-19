@@ -15,7 +15,7 @@ Spouts can be created through the following methods:
 A spout can store 1000 mB of any fluid, which can be added by a [[Mechanical Pump]]. If an item passes under the spout (whether in the world or on a [[Depot]] or [[Mechanical Belt]]) that has a valid filling recipe with the spout's fluid, the recipe will be applied automatically.
 
 ### Filling recipes
-| Item | Fluid | Output |
+| Item Input | Fluid Input | Output |
 | ------------- | ------------- | ------------- |
 | [Blaze Cake Base](Blaze-Cake) | 250 mB Lava | 1 [[Blaze Cake]]
 | Bucket | 1000 mB Chocolate | 1 Chocolate Bucket
