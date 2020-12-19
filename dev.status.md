@@ -1,11 +1,8 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-The Create Team is currently focusing on pushing the next big content update, **Create Beta 0.3**, as well as a port to Minecraft **1.16.3**.<br>
-0.3 will rework some of our logistical components, introduce fluid handling and holds some exciting new possibilities for moving contraptions.  
-If you are interested in a sneak-peek, check out our [Feature Friday](https://imgur.com/a/DigT2bk) album, to which we add a new teaser every week.<br><br>
-The new release will be available for both 1.15.2 and 1.16.3.
+The Create Team is currently fixing bugs for the previously released version 0.3. After a winter break, development may continue with more exciting content to have fun with.
 
-As with any update, we sadly cannot give out ETA's for releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
+As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
 ### Supported Game Versions
 
@@ -17,16 +14,10 @@ Before you start looking for your desired version and end up disappointed in our
 
 Thank you for understanding. =)
 
-### Minecraft 1.16
-_Port in Progess_  
-
-The 1.16 update holds some exciting new features to the main game, Mojang has truly picked up the pace!  
-Create 0.3 will come with a release for this version, stay tuned!
-
-### Minecraft 1.15
+### Minecraft 1.15 & 1.16
 _Full support_  
 
-Forge 1.15 is a wonderful place to develop on. This is currently our preferred version to work with. Any updates are certainly going to be available here and then moved over to more recent versions when the time comes.
+Forge 1.15.2 & 1.16.4 are wonderful places to develop on. These are currently our preferred versions to work with. Any updates are certainly going to be available here.
 
 ### Minecraft 1.14
 _Partial support_  
