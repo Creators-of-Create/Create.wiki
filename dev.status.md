@@ -14,6 +14,11 @@ Before you start looking for your desired version and end up disappointed in our
 
 Thank you for understanding. =)
 
+### Minecraft 1.17
+_Not yet supported_  
+
+Mojang announced some exciting stuff for 1.17, one might wonder if Create can already exist for the snapshots. Sadly, in the world of mods, everything takes some time to settle. Even after the full release of Mojangs next update, it'll be a while until you see Create and you other favourite mods show up as compatible.
+
 ### Minecraft 1.15 & 1.16
 _Full support_  
 
