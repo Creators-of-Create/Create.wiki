@@ -39,7 +39,7 @@ The Press will automatically process any valid recipe it detects inside the Basi
 | 4 Dark Scoria | 4 Polished Dark Scoria |
 | 4 Diorite | 4 Polished Diorite |
 | 4 Dolomite | 4 Polished Dolomite |
-| 4 End Stone | 1 End Stone Bricks |
+| 4 End Stone | 4 End Stone Bricks |
 | 4 Gabbro | 4 Polished Gabbro |
 | 4 Glowstone Dust | 1 Glowstone |
 | 4 Granite | 4 Polished Granite |
