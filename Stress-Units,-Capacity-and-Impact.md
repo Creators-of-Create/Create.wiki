@@ -20,8 +20,8 @@ Now that we have [[Rotation|Generate and Convey]] and [[Speed|Changing Gears]] c
 | ------------- | ------------- |
 | **1 SU** | [[Cuckoo Clock]]<br>[[Mechanical Belt]] |
 | **2 SU** | [[Encased Fan]] (as component)<br>[[Mechanical Crafter]] (for each unit) |
-| **4 SU** | [[Deployer]]<br>[[Mechanical Bearing]] (as component)<br>[[Mechanical Drill]]<br>[[Mechanical Mixer]]<br>[[Mechanical Piston]]<br>[[Mechanical Saw]]<br>[[Millstone]]<br>[[Rope Pulley]] |
-| **8 SU** | [[Crushing Wheels]] (for each unit)<br>[[Mechanical Press]] |
+| **4 SU** | [[Deployer]]<br>[[Hose Pulley]]<br>[[Mechanical Bearing]] (as component)<br>[[Mechanical Drill]]<br>[[Mechanical Mixer]]<br>[[Mechanical Piston]]<br>[[Mechanical Pump]]<br>[[Mechanical Saw]]<br>[[Millstone]]<br>[[Rope Pulley]] |
+| **8 SU** | [[Crushing Wheels]] (for each unit)<br>[[Mechanical Arm]]<br>[[Mechanical Press]] |
 
 ## SU and Speed
 
