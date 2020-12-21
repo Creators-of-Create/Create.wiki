@@ -10,7 +10,7 @@ The Deployer is a component that is extremely versatile in use. It can simulate 
 Deployers can be created through the following methods:
 | Recipe  | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786955991928537088/unknown.png" width="250"> | **Crafting:**<br>1 [[Brass Casing]]<br>2 [Cogwheels](Cogwheel)<br>1 [Electron Tube](Crafting-Components)<br>1 [Hand](Crafting-Components) | 1 Deployer |
+| <img src="https://i.imgur.com/6ErJoqa.png" width="250"> | **Crafting:**<br>1 [[Brass Casing]]<br>2 [Cogwheels](Cogwheel)<br>1 [Electron Tube](Crafting-Components)<br>1 [Hand](Crafting-Components) | 1 Deployer |
 
 ## Usage
 * Deployers activate in the block space that is **2m in front of them**. Between the active area and the deployer can be any other block, it will be ignored/phased through.
