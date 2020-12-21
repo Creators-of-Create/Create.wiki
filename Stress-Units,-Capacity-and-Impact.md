@@ -9,9 +9,9 @@ Now that we have [[Rotation|Generate and Convey]] and [[Speed|Changing Gears]] c
 | Generator  | Stress capacity | Speed |
 | ------------- | ------------- | ------------- |
 | [[Creative Motor]] | 16384 SU per RPM | -256 to 256 RPM |
-| [[Encased Fan]] | 32 SU per RPM<br>(512 SU total) | 16 RPM |
+| [[Encased Fan]] | 16 SU per RPM<br>(64 SU total) | 4 RPM |
 | [[Furnace Engine]] | 1024 SU per RPM<br>(16384 SU total) | 16 RPM |
-| [[Mechanical Bearing]] | 512 SU per RPM | 1 to 16 RPM |
+| [[Windmill Bearing]] | 512 SU per RPM | 1 to 16 RPM |
 | [[Waterwheel]] | 16 SU per RPM | 6, 8, 10, 12, or 16 RPM |
 
 ### List of Consumers by stress requirement
@@ -20,7 +20,7 @@ Now that we have [[Rotation|Generate and Convey]] and [[Speed|Changing Gears]] c
 | ------------- | ------------- |
 | **1 SU** | [[Cuckoo Clock]]<br>[[Mechanical Belt]] |
 | **2 SU** | [[Encased Fan]] (as component)<br>[[Mechanical Crafter]] (for each unit) |
-| **4 SU** | [[Deployer]]<br>[[Hose Pulley]]<br>[[Mechanical Bearing]] (as component)<br>[[Mechanical Drill]]<br>[[Mechanical Mixer]]<br>[[Mechanical Piston]]<br>[[Mechanical Pump]]<br>[[Mechanical Saw]]<br>[[Millstone]]<br>[[Rope Pulley]] |
+| **4 SU** | [[Deployer]]<br>[[Hose Pulley]]<br>[[Mechanical Bearing]]<br>[[Mechanical Drill]]<br>[[Mechanical Mixer]]<br>[[Mechanical Piston]]<br>[[Mechanical Pump]]<br>[[Mechanical Saw]]<br>[[Millstone]]<br>[[Rope Pulley]] |
 | **8 SU** | [[Crushing Wheels]] (for each unit)<br>[[Mechanical Arm]]<br>[[Mechanical Press]] |
 
 ## SU and Speed
