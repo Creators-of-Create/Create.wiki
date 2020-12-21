@@ -11,13 +11,13 @@ The **large cogwheel** is a larger variant of the cogwheel that can relay rotati
 Cogwheels can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786932388713594880/unknown.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>8 Wooden Buttons (any type) | 8 Cogwheels |
+| <img src="https://i.imgur.com/TSU1S5v.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>8 Wooden Buttons (any type) | 8 Cogwheels |
 
 ### Obtaining Large Cogwheels
 Large Cogwheels can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786931980775718932/unknown.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>4 Planks (any type)<br>4 Wooden Buttons (any type) | 2 Large Cogwheels |
+| <img src="https://i.imgur.com/ZjpvIMU.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>4 Planks (any type)<br>4 Wooden Buttons (any type) | 2 Large Cogwheels |
 
 ## Usage
 
