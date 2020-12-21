@@ -6,7 +6,7 @@ Content observers are a redstone-based component capable of detecting items in i
 Content Observers can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/aRaEZXO.png" width="250"> | **Crafting:**<br>1 [[Brass Casing]]<br>1 [Iron Ingot](Iron)<br>1 Observer<br> 1 Redstone Dust | 1 Belt Observer |
+| <img src="https://i.imgur.com/OAZ6XxR.png" width="250"> | **Crafting:**<br>1 [[Brass Casing]]<br>1 [Iron Ingot](Iron)<br>1 Observer<br> 1 Redstone Dust | 1 Belt Observer |
 
 ## Usage
 Content observers must be placed facing the observed component. Content observers have a filter slot, able to accept items and [[Filters|Filter]].
