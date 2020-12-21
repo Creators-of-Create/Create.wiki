@@ -1,11 +1,11 @@
-**Brass** is a material used in Brass Casing and more advanced kinetic blocks, which serves as an entry-point to the logistical components of Create. It does not generate in the world as an ore; rather, it must be created in a [[Mechanical Mixer]] as an alloy of [[Copper]] and [[Zinc]]. As such, since copper and zinc are not renewable, brass is not renewable either. Five forms of brass exist: **Brass Ingots**, **Brass Nuggets**, **Blocks of Brass**, **Brass Sheets**, and **Crushed Brass**.
+**Brass** is a material used in Brass Casing and more advanced kinetic blocks, which serves as an entry-point to the logistical components of Create. It does not generate in the world as an ore; rather, it must be created in a [[Mechanical Mixer]] as an alloy of [[Copper]] and [[Zinc]]. As such, since copper and zinc are not renewable, brass is not renewable either. Five forms of brass exist: **Brass Blocks**, **Brass Ingots**, **Brass Nuggets**, **Brass Sheets**, and **Crushed Brass**.
 
 ## Obtaining
 ### Obtaining Brass Blocks
 Brass Blocks can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/ktQUchu.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Brass Ingots | 1 Block of Brass |
+| <img src="https://i.imgur.com/ktQUchu.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Brass Ingots | 1 Brass Block |
 
 ### Obtaining Brass Ingots
 Brass Ingots can be created through the following methods:
@@ -33,5 +33,5 @@ Brass Sheets can be created through the following methods:
 Crushed Brass can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| | **[Crushing](Crushing-Wheels):**<br>1 Block of Brass | 5 Crushed Brass |
+| | **[Crushing](Crushing-Wheels):**<br>1 Brass Block | 5 Crushed Brass |
 | | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Crushed Copper](Copper) <br> 1 [Crushed Zinc](Zinc) | 2 Crushed Brass |
