@@ -7,7 +7,7 @@ Analog Levers are an alternative to vanilla levers, instead able to output any r
 Analog Levers can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://imgur.com/hc6oSPU" width="250"> | **Crafting:**<br>1 [[Andesite Casing]]<br>1 Stick | 1 Analog Lever |
+| <img src="https://i.imgur.com/hc6oSPU.png" width="250"> | **Crafting:**<br>1 [[Andesite Casing]]<br>1 Stick | 1 Analog Lever |
 
 ## Usage
 The signal strength of an Analog Lever may be increased by one by right clicking it. The signal strength of an Analog Lever may be decreased by one by right clicking it with an empty hand while sneaking.
