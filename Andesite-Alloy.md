@@ -14,7 +14,7 @@ Andesite Alloy can be used in the following recipes:
 | Recipe  | Input | Output |
 | ------------- | ------------- | ------------- |
 | <img src="https://i.imgur.com/TSU1S5v.png" width="250"> | **Crafting:**<br>1 Andesite Alloy<br>8 Wooden Buttons (any type) | 8 [Cogwheels](Cogwheel) |
-| | **[Mechanical Crafting](Mechanical-Crafter):**<br>16 Andesite Alloy<br>4 Wooden Planks (any type)<br> 1 Stone Variant (any type) | 2 [[Crushing Wheels]] |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/786948309252046858/unknown.png" width="250"> | **[Mechanical Crafting](Mechanical-Crafter):**<br>16 Andesite Alloy<br>4 Wooden Planks (any type)<br> 1 Stone Variant (any type) | 2 [[Crushing Wheels]] |
 | <img src="https://i.imgur.com/YlqBxEX.png" width="250"> | **Crafting:**<br>1 Andesite Alloy<br>4 [Brass Sheets](Brass) | 1 [Brass Hand](Crafting-Components) |
 | <img src="https://i.imgur.com/ZjpvIMU.png" width="250"> | **Crafting:**<br>1 Andesite Alloy<br>4 Planks (any type)<br>4 Wooden Buttons (any type) | 2 [Large Cogwheels](Cogwheel) |
 | <img src="https://i.imgur.com/Q6NACaK.png" width="250"> | **Crafting:**<br>1 Andesite Alloy<br>4 [Iron Sheets](Iron) | 1 [Propeller](Crafting-Components) |
