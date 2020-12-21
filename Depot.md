@@ -7,4 +7,4 @@ The **Depot** is a block added by Create that functions as a temporary storage p
 Depots can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/789948607923093524/unknown.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>1 [Andesite Casing](Casing) | 1 Depot |
+| <img src="https://i.imgur.com/DYfera8.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>1 [Andesite Casing](Casing) | 1 Depot |
