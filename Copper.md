@@ -1,48 +1,48 @@
-**Copper** is a material generated as an ore in the world around surface level. It is used to make [[Brass]] and as an ingredient for various components. Six forms of copper exist: **Blocks of Copper**, **Crushed Copper**, **Copper Ingots**, **Copper Nuggets**, **Copper Ore**, and **Copper Sheets**.
+**Copper** is a material generated as an ore in the world around surface level. It is used to make [[Brass]] and as an ingredient for various components. Six forms of copper exist: **Copper Blocks**, **Copper Ingots**, **Copper Nuggets**, **Copper Ore**, **Copper Sheets**, and **Crushed Copper**.
 
 ## Obtaining
-### Obtaining Blocks of Copper
-Blocks of copper can be created through the following methods:
-| Method | Input | Output |
+### Obtaining Copper Blocks
+Copper Blocks can be created through the following methods:
+| Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| Crafting <br> [Compacting](Mechanical-Press) | 9 Copper Ingots | 1 Block of Copper |
-
-### Obtaining Crushed Copper
-Crushed copper can be created through the following methods:
-| Method | Input | Output |
-| ------------- | ------------- | ------------- |
-| [Crushing](Crushing-Wheels) | 1 Block of Copper | 5 Crushed Copper |
-| [Crushing](Crushing-Wheels) | 1 Copper Ore | 1 Crushed Copper <br> 2 additional Crushed Copper (30% chance each) <br> 1 [[Cobblestone]] (12% chance) |
-| [Milling](Millstone) | 1 Copper Ore | 1 Crushed Copper |
+| <img src="https://i.imgur.com/cdOf9EN.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Copper Ingots | 1 Copper Block |
 
 ### Obtaining Copper Ingots
-Copper ingots can be created through the following methods:
-| Method | Input | Output |
+Copper Ingots can be created through the following methods:
+| Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| Crafting <br> [Compacting](Mechanical-Press) | 9 Copper Nuggets | 1 Copper Ingot |
-| Smelting | 1 Crushed Copper | 1 Copper Ingot |
-| Smelting | 1 Copper Ore | 1 Copper Ingot |
-| Crafting <br> [Mixing](Mechanical-Mixer) | 1 Block of Copper | 9 Copper Ingots |
+| <img src="https://i.imgur.com/hGtHkPv.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Copper Nuggets | 1 Copper Ingot |
+| | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Copper Ore | 1 Copper Ingot |
+| | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Crushed Copper | 1 Copper Ingot |
+| <img src="https://i.imgur.com/Cu7lqGX.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Copper Block | 9 Copper Ingots |
 
 ### Obtaining Copper Nuggets
-Copper nuggets can be created through the following methods:
-| Method | Input | Output |
+Copper Nuggets can be created through the following methods:
+| Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| [Washing](Encased-Fan) | 1 Crushed Copper | 10 Copper Nuggets <br> 5 additional Copper Nuggets (50% chance each) |
-| Crafting <br> [Mixing](Mechanical-Mixer) | 1 Copper Ingot | 9 Copper Nuggets |
+| <img src="https://i.imgur.com/dJsJ6zs.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Copper Ingot | 9 Copper Nuggets |
+| | **[Bulk Washing](Encased-Fan):**<br>1 Crushed Copper | 10 Copper Nuggets <br> 5 additional Copper Nuggets (50% chance each) |
 
 ### Obtaining Copper Ore
 Copper ore generates in veins near surface level throughout the world. It cannot be created through any method. Since copper ore is required to create any other form of copper, this means that copper is not renewable.
 
 ### Obtaining Copper Sheets
-Copper sheets can be created through the following methods:
-| Method | Input | Output |
+Copper Sheets can be created through the following methods:
+| Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| [Pressing](Mechanical-Press) | 1 Copper Ingot | 1 Copper Sheet |
+| | **[Pressing](Mechanical-Press):**<br>1 Copper Ingot | 1 Copper Sheet |
+
+### Obtaining Crushed Copper
+Crushed Copper can be created through the following methods:
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| | **[Crushing](Crushing-Wheels):**<br>1 Copper Block | 5 Crushed Copper |
+| | **[Crushing](Crushing-Wheels):**<br>1 Copper Ore | 1 Crushed Copper <br> 2 additional Crushed Copper (30% chance each) <br> 1 [[Cobblestone]] (12% chance) |
+| | **[Milling](Millstone):**<br>1 Copper Ore | 1 Crushed Copper |
 
 ## Usage
 Copper can be used in the following recipes:
-| Method | Input  | Output |
+| Recipe | Input  | Output |
 | ------------- | ------------- | ------------- |
-| [Mixing](Mechainical_Mixer) ([Heated](Blaze-Heater))| 1 Copper Ingot <br> 1 [Zinc Bar](Zinc) | 2 [Brass Ingots](Brass) |
-| [Mixing](Mechainical_Mixer) ([Heated](Blaze-Heater))| 1 Crushed Copper <br> 1 [Crushed Zinc](Zinc) | 2 [Crushed Brass](Brass)|
+| | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Crushed Copper](Copper) <br> 1 [Crushed Zinc](Zinc) | 2 Crushed Brass |
+| | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Copper Ingot](Copper)<br>1 [Zinc Bar](Zinc) | 2 Brass Ingots |
