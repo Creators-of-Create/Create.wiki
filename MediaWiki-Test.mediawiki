@@ -17,3 +17,12 @@ Maybe content?
 ; Another term:
 : A definition with '''bold''' and ''italic'' text!
 
+----
+
+{|
+! Top Left !! Top Right
+|-
+| Centre Left || Centre Right
+|-
+|colspan="2" | Bottom 
+|}
