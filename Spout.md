@@ -12,7 +12,7 @@ Spouts can be created through the following methods:
 
 ## Usage
 
-A spout can store 1000 mB of any fluid, which can be added by a [[Mechanical Pump]]. If an item passes under the spout (whether in the world or on a [[Depot]] or [[Mechanical Belt]]) that has a valid filling recipe with the spout's fluid, the recipe will be applied automatically.
+A spout can store 1000 mB of any fluid, which can be added by a [[Mechanical Pump]]. Filling recipes that use the spout's fluid will be applied automatically to items below the spout on a [[Mechanical Belt]] or a [[Depot]].
 
 ### Filling recipes
 | Item Input | Fluid Input | Output |
