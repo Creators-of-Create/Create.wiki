@@ -1,4 +1,4 @@
-**Brass** is a material used in Brass Casing and more advanced kinetic blocks, which serves as an entry-point to the logistical components of Create. It does not generate in the world as an ore; rather, it must be created in a [[Mechanical Mixer]] as an alloy of [[Copper]] and [[Zinc]]. As such, since copper and zinc are not renewable, brass is not renewable either. Five forms of brass exist: **Brass Blocks**, **Brass Ingots**, **Brass Nuggets**, **Brass Sheets**, and **Crushed Brass**.
+**Brass** is a material used in [Brass Casing](Casing) and more advanced kinetic blocks, which serves as an entry-point to the logistical components of Create. It does not generate in the world as an ore; rather, it must be created in a [[Mechanical Mixer]] as an alloy of [[Copper]] and [[Zinc]]. As such, since copper and zinc are not renewable, brass is not renewable either. Five forms of brass exist: **Brass Blocks**, **Brass Ingots**, **Brass Nuggets**, **Brass Sheets**, and **Crushed Brass**.
 
 ## Obtaining
 ### Obtaining Brass Blocks
