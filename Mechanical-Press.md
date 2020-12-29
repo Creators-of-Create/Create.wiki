@@ -6,14 +6,20 @@ Its primary use is to press [[Ingots into Plates|Create's-Materials]], used exte
 
 Mechanical Presses are powered by an internal [[shaft|Generate-and-Convey#Shaft]], accessed from two opposite sides. Much like shafts, Presses will relay [[rotation|The-Basics-of-Rotation-in-Create]] along their axis. It will always press/compact items at the same speed, regardless of how much power is provided to it.
 
-## Pressing
+## Obtaining
+Mechanical Presses can be created through the following methods:
+| Recipe  | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://i.imgur.com/yEwt8Fd.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>1 [Andesite Casing](Casing)<br>1 [Block of Iron](Iron)<br>2 [Cogwheels](Cogwheel) | 1 Mechanical Press |
 
+## Usage
+
+### Pressing
 By default, the Mechanical Press will try to stamp items underneath it. This can be set up in two ways:
 
 - When placed one space above any block, it will process all stacks of valid items above the block when given a Redstone signal. Items with no pressing recipe are unaffected;
 - When placed one space above a [[conveyor belt|Generate-and-Convey#Belt]], it will automatically press stacks of incoming items, stalling the belt until each operation is done. Items with no pressing recipe are ignored.
 
-### Pressing recipes
 | Input  | Output |
 | ------------- | ------------- |
 | 1 [Brass Ingot](Brass) | 1 [Brass Sheet](Brass) |
@@ -23,13 +29,11 @@ By default, the Mechanical Press will try to stamp items underneath it. This can
 | 1 [Iron Ingot](Iron) | 1 [Iron Sheet](Iron) |
 | 1 Sugar Cane | 1 Paper |
 
-## Compacting
-
+### Compacting
 When a Mechanical Press is placed above a [[Basin]], it will begin compacting ingredients instead of pressing them. This will attempt to craft the basin's contents into a 2x2 (e.g. Glowstone Block) or 3x3 grid shape (e.g. Block of Iron)
 
 The Press will automatically process any valid recipe it detects inside the Basin, regardless if there are leftovers inside, as long as the Basin has inventory space remaining.
 
-### Compacting recipes
 | Input  | Output |
 | ------------- | ------------- |
 | 4 Andesite | 4 Polished Andesite |
