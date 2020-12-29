@@ -7,13 +7,13 @@ Filters and Attribute Filters can only be placed on blocks with filter slots, na
 Filters can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://imgur.com/yDgQluD" width="250"> | **Crafting:**<br>2 [Iron Nuggets](Iron)<br>1 Wool (any colour) | 1 Filter |
+| <img src="https://i.imgur.com/yDgQluD.png" width="250"> | **Crafting:**<br>2 [Iron Nuggets](Iron)<br>1 Wool (any colour) | 1 Filter |
 
 ### Attribute Filters
 Attribute Filters can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://imgur.com/ZtiUq97" width="250"> | **Crafting:**<br>2 [Brass Nuggets](Brass)<br>1 Wool (any colour) | 1 Attribute Filter |
+| <img src="https://i.imgur.com/ZtiUq97.png" width="250"> | **Crafting:**<br>2 [Brass Nuggets](Brass)<br>1 Wool (any colour) | 1 Attribute Filter |
 
 ## Modes
 
