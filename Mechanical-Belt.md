@@ -4,7 +4,7 @@ R-clicked while Sneaking: Resets the first selected position for the Belt.
 
 Stress requirement: **1 SU** per RPM
 
-A Mechanical Belt is a mechanical component added by Create that functions as a tool for conveying rotation and for moving items and entities. A Mechanical Belt can be placed over any number of [Shafts](Shaft) arranged horizontally, vertically, or diagonally in a single line, provided that no obstructions are present. An [[Andesite Casing]] or [[Brass Casing]] can be placed over any segment of a belt, allowing several additional blocks to be connected, including [Tunnels](Tunnel).
+A Mechanical Belt is a mechanical component added by Create that functions as a tool for conveying rotation and for moving items and entities. A Mechanical Belt can be placed over any number of [Shafts](Shaft) arranged horizontally, vertically, or diagonally in a single line, provided that no obstructions are present. An [Andesite Casing](Casing) or [Brass Casing](Casing) can be placed over any segment of a belt, allowing several additional blocks to be connected, including [Tunnels](Tunnel).
 
 ## Conveying Rotation
 
