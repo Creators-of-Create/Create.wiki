@@ -4,7 +4,7 @@ The **Basin** is a block that holds items and fluids used in [mixing](Mechanical
 Basins can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/roWy6W6.png" width="250"> | **Crafting:**<br>5 [[Andeiste Alloy]] | 1 Basin |
+| <img src="https://i.imgur.com/roWy6W6.png" width="250"> | **Crafting:**<br>5 [[Andesite Alloy]] | 1 Basin |
 
 ## Usage
 
