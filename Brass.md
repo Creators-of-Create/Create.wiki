@@ -13,14 +13,14 @@ Brass Ingots can be created through the following methods:
 | ------------- | ------------- | ------------- |
 | <img src="https://i.imgur.com/ku5Mr1V.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Brass Nuggets | 1 Brass Ingot |
 | | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Crushed Brass | 1 Brass Ingot |
-| <img src="https://i.imgur.com/tXPj071.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Brass Block | 9 Brass Ingots |
+| <img src="https://i.imgur.com/tXPj071.png" width="250"> | **Crafting:**<br>1 Brass Block | 9 Brass Ingots |
 | | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Copper Ingot](Copper)<br>1 [Zinc Bar](Zinc) | 2 Brass Ingots |
 
 ### Obtaining Brass Nuggets
 Brass Nuggets can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/mYkBQyH.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Brass Ingot | 9 Brass Nuggets |
+| <img src="https://i.imgur.com/mYkBQyH.png" width="250"> | **Crafting:**<br>1 Brass Ingot | 9 Brass Nuggets |
 | | **[Bulk Washing](Encased-Fan):**<br>1 Crushed Brass | 10 Brass Nuggets <br> 5 additional Brass Nuggets (50% chance each) |
 
 ### Obtaining Brass Sheets
