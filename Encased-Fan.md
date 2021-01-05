@@ -27,7 +27,7 @@ These recipes can be applied to items either in the world or on a [[Mechanical B
 
 **Warning:** passing incompatible items through bulk blasting, such as your tools or smoking recipes, will **incinerate** them. This can be disastrous if you're not careful, or useful for quick item disposal. Filters can help control which items get extracted to be bulk blasted.
 
-## Bulk washing recipes
+### Bulk washing recipes
 | Input  | Output |
 | ------------- | ------------- |
 | 1 Bucket | 1 Water Bucket |
