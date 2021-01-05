@@ -33,10 +33,10 @@ These recipes can be applied to items either in the world or on a [[Mechanical B
 | 1 Bucket | 1 Water Bucket |
 | 1 Concrete Powder (any color) | 1 Concrete (same color) |
 | 1 [Crushed Brass](Brass)| 10 [Brass Nuggets](Brass) <br> 5 additional Brass Nuggets (50% chance each) |
-| 1 [Crushed Copper](Copper) | 10 [Copper Nuggets](Copper) <br> 5 additional Copper Nuggets (50% chance each) |
+| 1 [Crushed Copper Ore](Copper) | 10 [Copper Nuggets](Copper) <br> 5 additional Copper Nuggets (50% chance each) |
 | 1 [Crushed Gold Ore](Gold) | 10 [Gold Nuggets](Gold) <br> 5 additional Gold Nuggets (50% chance each) |
 | 1 [Crushed Iron Ore](Iron) | 10 [Iron Nuggets](Iron) <br> 5 additional Iron Nuggets (50% chance each) |
-| 1 [Crushed Zinc](Zinc) | 10 [Zinc Nuggets](Zinc) <br> 5 additional Zinc Nuggets (50% chance each) |
+| 1 [Crushed Zinc Ore](Zinc) | 10 [Zinc Nuggets](Zinc) <br> 5 additional Zinc Nuggets (50% chance each) |
 | 1 Glass (stained) | 1 Glass (clear) |
 | 1 Glass Pane (stained) | 1 Glass Pane (clear) |
 | 1 Gravel | 1 Flint (25% chance) <br> 1 [Iron Nugget](Iron) (12% chance) |
