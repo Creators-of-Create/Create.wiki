@@ -12,16 +12,16 @@ In order to function, the Mixer requires a **[[minimum speed|Changing-Gears]]** 
 The Mixer can apply the following recipes. Some of these recipes require the basin to be heated underneath by a [[Blaze Burner]].
 
 ### Mixing recipes
-| Input | Output | [Heating](Blaze-Burner) |
+| Input | [Heating](Blaze-Burner) | Output |
 | ------------- | ------------- | ------------- |
-| 1 Andesite <br> 1 [Iron Nugget](Iron) | 1 Andesite Alloy | No Heating Required |
-| 1 Andesite <br> 1 [Zinc Nugget](Zinc) | 1 Andesite Alloy | No Heating Required |
-| 1 [Copper Ingot](Copper) <br> 1 [Zinc Ingot](Zinc) | 2 [Brass Ingots](Brass) | Heated |
-| 1 Leaves (any type) <br> 250 mB Water <br> 250 mB Milk | 500 mB [[Builder's Tea]] | Heated |
-| 1 Sugar <br> 1 Cocoa Beans <br> 250 mB Milk | 250 mB [[Chocolate]] | Heated |
-| 1 [Polished Rose Quartz](Create's-Materials#Other-Materials) <br> 3 [Powdered Obsidian](Create's-Materials#Other-Materials) <br> 3 Glowstone Dust | 1 [Chromatic Compound](Create's-Materials#Other-Materials) | Super-Heated |
-| 1 [Crushed Copper Ore](Copper) <br> 1 [Crushed Zinc Ore](Zinc) | 2 [Crushed Brass](Brass) | Heated |
-| 1 Stone or Cobblestone (any type) | 50 mB Lava | Super-Heated |
+| 1 Andesite <br> 1 [Iron Nugget](Iron) | | 1 Andesite Alloy |
+| 1 Andesite <br> 1 [Zinc Nugget](Zinc) | | 1 Andesite Alloy |
+| 1 [Copper Ingot](Copper) <br> 1 [Zinc Ingot](Zinc) | Heated | 2 [Brass Ingots](Brass) |
+| 1 Leaves (any type) <br> 250 mB Water <br> 250 mB Milk | Heated | 500 mB [[Builder's Tea]] |
+| 1 Sugar <br> 1 Cocoa Beans <br> 250 mB Milk | Heated | 250 mB [[Chocolate]] |
+| 1 [Polished Rose Quartz](Create's-Materials#Other-Materials) <br> 3 [Powdered Obsidian](Create's-Materials#Other-Materials) <br> 3 Glowstone Dust | [Super-Heated](Blaze-Cake) | 1 [Chromatic Compound](Create's-Materials#Other-Materials) |
+| 1 [Crushed Copper Ore](Copper) <br> 1 [Crushed Zinc Ore](Zinc) | Heated | 2 [Crushed Brass](Brass) |
+| 1 Stone or Cobblestone (any type) | [Super-Heated](Blaze-Cake) | 50 mB Lava |
 
 The Mechanical Mixer can also apply any multi-item shapeless recipe (other than those that can be applied through [compacting](Mechanical-Press)) to its ingredients.
 
