@@ -1,9 +1,4 @@
-> Andesite Funnel: A general item transfer component, transitioning items between means of transportation. Can be controlled with a redstone signal.<br>
-General Behaviour: The open face will collect ground items in the block space in front of it and insert them into any container on the opposite side of the funnel.<br>
-When mounted on belts, depots, and similar: Collects or Places items onto the mounted component, from or to the inventory behind itself. Whenever the funnel has specific directionality, it can be controlled using a Wrench.<br>
-When vertically between two inventories: Will transfer items downward, much like a buffer-less hopper.
-
-> Brass Funnel: A general item transfer component, transitioning items between means of transportation. Can be controlled with a redstone signal. Comes with a handy filter.<br>
+> A general item transfer component, transitioning items between means of transportation. Can be controlled with a redstone signal.<br>
 General Behaviour: The open face will collect ground items in the block space in front of it and insert them into any container on the opposite side of the funnel.<br>
 When mounted on belts, depots, and similar: Collects or Places items onto the mounted component, from or to the inventory behind itself. Whenever the funnel has specific directionality, it can be controlled using a Wrench.<br>
 When vertically between two inventories: Will transfer items downward, much like a buffer-less hopper.
