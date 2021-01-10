@@ -17,7 +17,7 @@ The **Brass Funnel** is a more advanced version of the Andesite Funnel that can 
 Andesite Funnels can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/789936545544404992/unknown.png" width="250"> | **Crafting:**<br>2 [[Andeiste Alloy]]<br>2 Dried Kelp | 2 Andesite Funnels |
+| <img src="https://cdn.discordapp.com/attachments/701916216138137671/789936545544404992/unknown.png" width="250"> | **Crafting:**<br>2 [[Andesite Alloy]]<br>2 Dried Kelp | 2 Andesite Funnels |
 
 ### Obtaining Brass Funnels
 Brass Funnels can be created through the following methods:
