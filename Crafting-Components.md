@@ -40,7 +40,7 @@ These components can be used in the following recipes:
 | <img src="https://i.imgur.com/FIxZGja.png" width="250"> | **Crafting:**<br>2 [Brass Ingots](Brass)<br>1 Dried Kelp<br>1 Electron Tube | 1 [Brass Funnel](Funnel) |
 | <img src="https://i.imgur.com/2kcIYHs.png" width="250"> | **Crafting:**<br>2 [Brass Ingots](Brass)<br>2 Dried Kelp<br>1 Electron Tube | 1 [Brass Tunnel](Belt-Tunnel) |
 | <img src="https://i.imgur.com/F8PTrhs.png" width="250"> | **Crafting:**<br>[Brass Casing](Casing)<br>2 Electron Tubes<br>1 [[Shaft]]<br>1 [[Turntable]] | 1 [[Clockwork Bearing]] |
-| <img src="https://i.imgur.com/F8PTrhs.png" width="250"> | **Crafting:**<br>1 Electron Tube<br>6 [Gold Ingots](Gold)<br>1 Stick | 6 [Controller Rails](Controller-Rail) |
+| <img src="https://i.imgur.com/HOAuX22.png" width="250"> | **Crafting:**<br>1 Electron Tube<br>6 [Gold Ingots](Gold)<br>1 Stick | 6 [Controller Rails](Controller-Rail) |
 | <img src="https://i.imgur.com/6ErJoqa.png" width="250"> | **Crafting:**<br>1 [Brass Casing](Casing)<br>2 [Cogwheels](Cogwheel)<br>1 Electron Tube<br>1 Brass Hand | 1 [[Deployer]] |
 | <img src="https://i.imgur.com/V3iWtc9.png" width="250"> | **Crafting:**<br>1 [Andesite Casing](Casing)<br>2 [Cogwheels](Cogwheel)<br>1 Propeller<br>1 [[Shaft]] | 1 [[Encased Fan]] |
 | <img src="https://cdn.discordapp.com/attachments/701916216138137671/789930159666102282/unknown.png" width="250"> | **[Mechanical Crafting](Mechanical-Crafter):**<br>1 [Brass Ingot](Brass)<br>1 Brass Hand<br>1 [[Cogwheel]]<br>6 Sticks | 1 [[Extendo Grip]] |
