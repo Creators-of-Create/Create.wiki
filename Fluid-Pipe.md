@@ -12,6 +12,8 @@ A [[Mechanical Pump]] can be used to move fluids through connected fluid pipes f
 
 Right-clicking a straight segment of fluid pipe with a [[Wrench]] changes the texture to glass, allowing fluids inside to be visible. Additionally, this prevents the pipe from forming a junction in three or more directions, as glass pipes cannot turn corners.
 
+In addition to mechanical pumps, fluid pipes can connect to [Smart Fluid Pipes](Smart-Fluid-Pipe) and [Fluid Valves](Fluid-Valve), which cannot turn corners but otherwise function similarly in addition to their respective unique functions.
+
 The fluids a pipe can move include water, lava, honey, chocolate, milk, and all types of potions, splash potions, and lingering potions.
 
 ### Fluid Placement and Removal
