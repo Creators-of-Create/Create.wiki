@@ -29,7 +29,6 @@ When the air flow of an Encased Fan passes through [water](http://minecraft.game
 * **Bulk Washing:** an air flow containing water will apply bulk washing recipes, listed in the table below.
 * **Bulk Smoking:** an air flow containing fire, an unheated Blaze Burner, or a Campfire will apply any recipe that can be applied in a Smoker.
 * **Bulk Blasting:** an air flow containing lava or a heated Blaze Burner will apply any smelting recipe that can be applied in a [Furnace](http://minecraft.gamepedia.com/Furnace) but not a [Smoker](http://minecraft.gamepedia.com/Smoker).
-* **Bulk Blasting:** an air flow containing lava or a heated Blaze Burner will apply any smelting recipe that can be applied in a [Furnace](http://minecraft.gamepedia.com/Furnace) but not a [Smoker](http://minecraft.gamepedia.com/Smoker).
 
 These recipes can be applied to items either in the world or on a [[Mechanical Belt]].
 
