@@ -1,14 +1,19 @@
 Stress requirement: **4 SU** per RPM
 
-The Millstone is a more basic equivalent of the [[Crushing Wheels]], capable of applying milling recipes to any items inserted into it. A Millstone can be powered by a shaft from below or by a cogwheel from the side, it has a moderate stress impact.
-<br>
-* In order to insert items, you have two options:
-  * You can drop items on top of it, anything that can be processed will be picked up if the input buffer is empty.
-  * You can use **Hoppers, Funnels,** or other inserters to directly feed it items from any side.
+The Millstone is a more basic equivalent of the [[Crushing Wheels]], capable of applying milling recipes to any items inserted into it. A Millstone can be powered by a shaft from below or by a cogwheel from the side.
 
-* The millstone will take some time to process the inserted ingredient and show particles while its working. Once finished, the millstone will NOT drop or output the result by itself. You can do the following to redeem them:
-  * [Right-Click] the millstone with an empty hand to pick up everything in the output buffer manually
-  * Use **Funnels, Hoppers,** or other exporters to pull items out of the output buffer from any side.
+## Obtaining
+A Millstone can be created through the following methods:
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://i.imgur.com/Mczu2NC.png" width="250"> | **Crafting:**<br>2 [[Andesite Alloy]]<br>1 [[Cogwheel]]<br>1 Planks (any type)<br>1 Stone (any type) | 1 Millstone |
+
+## Usage
+A millstone can receive up to one stack of any single item, either by inserting with inventory logistics (hoppers, [funnels](Funnel), [chutes](Chute), and the like) or by dropping items directly on top. If there are less than 64 items in the millstone awaiting processing, it will be able to pick up more items.
+
+When the millstone is powered (either with a cogwheel from the side or a shaft from below), it will process the inserted ingredients over time. The processing speed will depend both on the specific ingredient and on the millstone's rotation speed. If there is not a valid milling recipe for the inserted items, they will simply be deleted one at a time. Particles will be shown while a millstone is working.
+
+Once the items are processed, all outputs will remain in the millstone unless removed with inventory logistics or by right-clicking with an empty hand. If there are no outputs to be picked up, right-clicking with an empty hand will pick up all items awaiting processing.
 
 ### Milling Recipes
 Note: recipes marked with an asterisk give different outputs when processed by crushing wheels.
@@ -29,12 +34,12 @@ Note: recipes marked with an asterisk give different outputs when processed by c
 | 1 Granite | 1 Red Sand |
 | 1 Grass | 1 Wheat Seeds (25% chance) |
 | 1 Gravel* | 1 Flint |
-| 1 [Gold Ore](Gold)* | 1 [Crushed Gold Ore](Gold) |
+| 1 Gold Ore* | 1 Crushed Gold Ore |
 | 1 Ink Sac | 2 Black Dye <br> 1 Gray Dye (10% chance) |
-| 1 [Iron Ore](Iron)* | 1 [Crushed Iron Ore](Iron) |
+| 1 Iron Ore* | 1 Crushed Iron Ore |
 | 1 Lapis Lazuli | 2 Blue Dye <br> 1 additional Blue Dye (10% chance) |
 | 1 Large Fern | 2 Green Dye <br> 1 additional Green Dye (10% chance) <br> 1 Wheat Seeds (10% chance) |
-| 1 [Nether Gold Ore](Gold)* | 1 [Crushed Gold Ore](Gold) |
+| 1 Nether Gold Ore* | 1 Crushed Gold Ore |
 | 1 Saddle | 3 Leather <br> 2 additional Leather (50% chance each) <br> 8 [Iron Nuggets](Iron) (25% chance each) |
 | 1 Sand* | 1 [[Limesand]] |
 | 1 Sugar Cane | 2 Sugar <br> 1 additional Sugar (10% chance) |
