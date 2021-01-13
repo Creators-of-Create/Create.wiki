@@ -21,14 +21,15 @@ When connected to [rotational force](The-Basics-of-Rotation-in-Create), an Encas
 
 ### Power generation
 
-When an Encased Fan is placed facedown directly over a heat source (fire, lava, a Blaze Burner, a [Campfire](http://minecraft.gamepedia.com/Campfire), or [magma](http://minecraft.gamepedia.com/Magma)) and powered by [redstone](http://minecraft.gamepedia.com/Redstone), it will provide 16 [SU](Stress-Units%2C-Capacity-and-Impact) per RPM at a speed 4 RPM. This is tied with a [[Windmill Bearing]] attached to a single [[Sail]] as the most compact power source in Create.
+When an Encased Fan is placed facedown directly over a heat source ([fire](http://minecraft.gamepedia.com/Fire), [lava](http://minecraft.gamepedia.com/Lava), a [[Blaze Burner]], a [Campfire](http://minecraft.gamepedia.com/Campfire), or [magma](http://minecraft.gamepedia.com/Magma)) and powered by [redstone](http://minecraft.gamepedia.com/Redstone), it will provide 16 [SU](Stress-Units%2C-Capacity-and-Impact) per RPM at a speed 4 RPM. This is tied with a [[Windmill Bearing]] attached to a single [[Sail]] as the most compact power source in Create.
 
 ### Bulk item processing
 
-When the air flow of an Encased Fan passes through [water](http://minecraft.gamepedia.com/Water), [lava](http://minecraft.gamepedia.com/Lava), [fire](http://minecraft.gamepedia.com/Fire), a [[Blaze Burner]], or a Campfire, the air flow downstream of the relevant block will apply processing recipes to items that pass through.
+When the air flow of an Encased Fan passes through [water](http://minecraft.gamepedia.com/Water), fire, lava, a Blaze Burner, or a Campfire, the air flow downstream of the relevant block will apply processing recipes to items that pass through.
 * **Bulk Washing:** an air flow containing water will apply bulk washing recipes, listed in the table below.
-* **Bulk Blasting:** an air flow containing lava or a heated Blaze Burner will apply any smelting recipe that can be applied in a [Furnace](http://minecraft.gamepedia.com/Furnace) but not a [Smoker](http://minecraft.gamepedia.com/Smoker).
 * **Bulk Smoking:** an air flow containing fire, an unheated Blaze Burner, or a Campfire will apply any recipe that can be applied in a Smoker.
+* **Bulk Blasting:** an air flow containing lava or a heated Blaze Burner will apply any smelting recipe that can be applied in a [Furnace](http://minecraft.gamepedia.com/Furnace) but not a [Smoker](http://minecraft.gamepedia.com/Smoker).
+* **Bulk Blasting:** an air flow containing lava or a heated Blaze Burner will apply any smelting recipe that can be applied in a [Furnace](http://minecraft.gamepedia.com/Furnace) but not a [Smoker](http://minecraft.gamepedia.com/Smoker).
 
 These recipes can be applied to items either in the world or on a [[Mechanical Belt]].
 
