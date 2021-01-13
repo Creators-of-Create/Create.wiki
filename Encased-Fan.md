@@ -1,4 +1,4 @@
-> Encased Fan: Converts Rotational Force to Air Currents and back. Has a variety of uses.<br>
+> Converts Rotational Force to Air Currents and back. Has a variety of uses.<br>
 When Powered by Redstone: Provides rotational force from any heat sources immediately below itself. The fan has to be facing down.<br>
 When Powered by Kinetics: Pushes or Pulls Entities, depending on the incoming Rotation speed.<br>
 When blowing through special blocks: Liquids and Fire particles are emitted into the air flow. This can be used to process items.
