@@ -24,9 +24,9 @@ By default, the Mechanical Press will try to stamp items underneath it. This can
 | ------------- | ------------- |
 | 1 [Brass Ingot](Brass) | 1 [Brass Sheet](Brass) |
 | 1 [Copper Ingot](Copper) | 1 [Copper Sheet](Copper) |
-| 1 [Gold Ingot](Gold) | 1 [Gold Sheet](Gold) |
+| 1 Gold Ingot | 1 Gold Sheet |
 | 1 Lapis Lazuli Block | 1 Lapis Sheet |
-| 1 [Iron Ingot](Iron) | 1 [Iron Sheet](Iron) |
+| 1 Iron Ingot | 1 Iron Sheet |
 | 1 Sugar Cane | 1 Paper |
 
 ### Compacting
