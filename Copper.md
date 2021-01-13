@@ -14,13 +14,13 @@ Copper Ingots can be created through the following methods:
 | <img src="https://i.imgur.com/hGtHkPv.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Copper Nuggets | 1 Copper Ingot |
 | | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Copper Ore | 1 Copper Ingot |
 | | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Crushed Copper | 1 Copper Ingot |
-| <img src="https://i.imgur.com/Cu7lqGX.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Copper Block | 9 Copper Ingots |
+| <img src="https://i.imgur.com/Cu7lqGX.png" width="250"> | **Crafting:**<br>1 Copper Block | 9 Copper Ingots |
 
 ### Obtaining Copper Nuggets
 Copper Nuggets can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/dJsJ6zs.png" width="250"> | **Crafting or [Mixing](Mechanical-Mixer):**<br>1 Copper Ingot | 9 Copper Nuggets |
+| <img src="https://i.imgur.com/dJsJ6zs.png" width="250"> | **Crafting:**<br>1 Copper Ingot | 9 Copper Nuggets |
 | | **[Bulk Washing](Encased-Fan):**<br>1 Crushed Copper | 10 Copper Nuggets <br> 5 additional Copper Nuggets (50% chance each) |
 
 ### Obtaining Copper Ore
