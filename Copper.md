@@ -44,5 +44,5 @@ Crushed Copper can be created through the following methods:
 Copper can be used in the following recipes:
 | Recipe | Input  | Output |
 | ------------- | ------------- | ------------- |
-| | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Crushed Copper](Copper) <br> 1 [Crushed Zinc](Zinc) | 2 Crushed Brass |
-| | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 [Copper Ingot](Copper)<br>1 [Zinc Bar](Zinc) | 2 Brass Ingots |
+| | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 Crushed Copper<br>1 [Crushed Zinc](Zinc) | 2 Crushed Brass |
+| | **[Mixing](Mechanical-Mixer) ([Heated](Blaze-Heater)):**<br>1 Copper Ingot<br>1 [Zinc Bar](Zinc) | 2 Brass Ingots |
