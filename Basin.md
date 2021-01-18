@@ -11,7 +11,7 @@ Basins can be created through the following methods:
 ### Mixing and Compacting
 If a basin is placed two blocks below a powered [[Mechanical Mixer]] or [[Mechanical Press]], the mixer or press will activate as soon as the basin contains all the ingredients for a valid recipe. A basin's [[filter]] slot can be used to restrict the set of recipes that will be performed.
 
-A basin can contain items, fluids, or both: a basin can contain up to 16 of each item and up to 1000 mB of each fluid. Ingredients can be added by [funnels](Funnel) and [pipes](Fluid-Pipe), and basins can also take in items floating in the world. Players can interact with a basin's fluid inventory in a similar manner to vanilla cauldrons.
+A basin can contain items, fluids, or both: a basin can contain up to 16 of each item and up to 1000 mB of each fluid. Items can be added by hoppers, [funnels](Funnel), and [fan](Encased-Fan)-powered [chutes](Chute), and fluids can be added by [pipes](Fluid-Pipe) and by [deployers](Deployer) holding buckets and bottles. Basins can also take in items floating in the world in and directly above their block space. Players can interact with a basin's fluid inventory in a similar manner to vanilla cauldrons.
 
 Some mixing recipes require a heated or super-heated [[Blaze Burner]] to be in the block underneath the basin. This set includes the recipes for [[brass]].
 
