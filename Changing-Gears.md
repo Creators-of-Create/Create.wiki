@@ -10,12 +10,12 @@ Powering the _small cogwheel_ results in the _larger_ one turning at **half** th
 
 ### Analog Belt Pulley
 
-The Analog Belt Pulley, when used in combination with encased belts, gives finer control over speed than cogwheels. It can increase _input_ speed for attached belts, or decrease _output_ speed of shafts connected to belts.
+The Analog Chain Gearshift, when used in combination with encased chain drives, gives finer control over speed than cogwheels. It can increase _input_ speed for attached belts, or decrease _output_ speed of shafts connected to belts.
 
-While acting as an input, the Analog Belt Pulley will increase the speed of attached belts based on the analog redstone signal it receives. A full power of 15 will double all belts' speed while values below will interpolate the factor from 2x to 1x.<br>
+While acting as an input, the Analog Chain Gearshift will increase the speed of attached belts based on the analog redstone signal it receives. A full power of 15 will double all belts' speed while values below will interpolate the factor from 2x to 1x.<br>
 ![](https://cdn.discordapp.com/attachments/622867820170182676/690208484377231400/Annotation_2020-03-19_154031r.png)
 
-While acting as an output, the Analog Belt Pulley will decrease the speed of connected shaft. A full power of 15 will half the speed and values below will interpolate the factor from 0.5x to 1x.<br>
+While acting as an output, the Analog Chain Gearshift will decrease the speed of connected shaft. A full power of 15 will half the speed and values below will interpolate the factor from 0.5x to 1x.<br>
 ![](https://cdn.discordapp.com/attachments/622867820170182676/690207594568089602/Annotation_2020-03-19_151829r.png)
 
 When unpowered, the belt pulley will not affect the speed at all and behaves like an encased belt.
