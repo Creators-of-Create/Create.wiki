@@ -1,10 +1,6 @@
-> Mechanical Belt: Connects two or more Shafts with a Mechanical Belt. Connected shafts will have the exact same rotation speed and direction. The Belt can act as a Conveyor for Items and Entities.<br>
-R-clicked on Shaft: Selects the shaft as one pulley of the Belt. Both selected shafts have to line up either Vertically, Horizontally, or Diagonally toward the Belt's direction.<br>
-R-clicked while Sneaking: Resets the first selected position for the Belt.
-
 Stress requirement: **1 SU** per RPM
 
-A Mechanical Belt is a mechanical component added by Create that functions as a tool for conveying rotation and for moving items and entities. A Mechanical Belt can be placed over any number of [Shafts](Shaft) arranged horizontally, vertically, or diagonally in a single line, provided that no obstructions are present. An [Andesite Casing](Casing) or [Brass Casing](Casing) can be placed over any segment of a belt, allowing several additional blocks to be connected, including [Tunnels](Tunnel).
+A Mechanical Belt is a mechanical component added by Create that functions as a tool for conveying rotation and for moving items and entities. A Mechanical Belt can be placed over any number of [Shafts](Shaft) arranged horizontally, vertically, or diagonally in a single line, provided that no obstructions are present and that the total length is no longer than twenty blocks. An [Andesite Casing](Casing) or [Brass Casing](Casing) can be placed over any segment of a belt, allowing several additional blocks to be connected, including [Tunnels](Tunnel).
 
 ## Conveying Rotation
 
