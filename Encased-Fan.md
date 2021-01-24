@@ -21,7 +21,7 @@ When connected to [rotational force](The-Basics-of-Rotation-in-Create), an Encas
 
 ### Power generation
 
-When an Encased Fan is placed facedown directly over a heat source (fire, lava, a [[Blaze Burner]], a campfire, or magma) and powered by redstone, it will provide 16 [SU](Stress-Units%2C-Capacity-and-Impact) per RPM at a speed 4 RPM. This is tied with a [[Windmill Bearing]] attached to a single [[Sail]] as the most compact power source in Create.
+When an Encased Fan is placed facedown directly over a heat source (fire, lava, a [[Blaze Burner]], a campfire, or magma) and powered by redstone, it will provide 16 [SU](Stress-Units%2C-Capacity-and-Impact) per RPM at a speed 4 RPM.
 
 ### Bulk item processing
 
