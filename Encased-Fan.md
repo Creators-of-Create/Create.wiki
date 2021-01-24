@@ -1,10 +1,6 @@
-> Converts Rotational Force to Air Currents and back. Has a variety of uses.<br>
-When Powered by Redstone: Provides rotational force from any heat sources immediately below itself. The fan has to be facing down.<br>
-When Powered by Kinetics: Pushes or Pulls Entities, depending on the incoming Rotation speed.<br>
-When blowing through special blocks: Liquids and Fire particles are emitted into the air flow. This can be used to process items.
-
-Stress requirement: **2 SU** per RPM (as component)<br>
-Stress capacity: **16 SU** per RPM at 4 RPM (as generator)
+**Stress requirement: [2 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM (as component)<br>
+**Stress capacity: [16 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM at 4 RPM (as generator)
+**Connection: [[Shaft]]**, in the back
 
 The Encased Fan is a mechanical component added by Create that functions as a tool for moving entities and items, as a generator, and as an essential component for bulk washing, bulk smelting, and bulk smoking.
 
