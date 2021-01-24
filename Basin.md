@@ -1,3 +1,5 @@
+**Fluid connection: [[Fluid Pipe]]**, on any side
+
 The **Basin** is a block that holds items and fluids used in [mixing](Mechanical-Mixer) and [compacting](Mechanical-Press) recipes. A basin can also function as an interaction point in [[Fluid Pipe]] symptoms where fluids can be directly placed or removed by a player. In a survival game, a Basin's most significant function is allowing for the creation of [[Brass]], which is essential for the creation of most advanced logistics components.
 
 ## Obtaining
