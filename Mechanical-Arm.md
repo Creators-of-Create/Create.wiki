@@ -1,4 +1,4 @@
-Stress requirement: **2 SU** per RPM
+Stress requirement: **2 SU** per RPM<br>
 Power source: **[[Cogwheel]]**, from side
 
 The **Mechanical Arm** is a block used for advanced item transport and sorting. It can pick up items from open inventories and deposit them into open inventories and funnels. It can also be used to feed [Blaze Burners](Blaze-Burner).
