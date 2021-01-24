@@ -1,5 +1,5 @@
 **Stress requirement: [2 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM (as component)<br>
-**Stress capacity: [16 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM at 4 RPM (as generator)
+**Stress capacity: [16 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM at 4 RPM (as generator)<br>
 **Connection: [[Shaft]]**, in the back
 
 The Encased Fan is a mechanical component added by Create that functions as a tool for moving entities and items, as a generator, and as an essential component for bulk washing, bulk smelting, and bulk smoking.
@@ -26,7 +26,7 @@ When the air flow of an Encased Fan passes through water, fire, lava, a Blaze Bu
 * **Bulk Smoking:** an air flow containing fire, an unheated Blaze Burner, or a Campfire will apply any recipe that can be applied in a Smoker.
 * **Bulk Blasting:** an air flow containing lava or a heated Blaze Burner will apply any smelting recipe that can be applied in a furnace but not a smoker.
 
-These recipes can be applied to items either in the world or on a [[Mechanical Belt]].
+These recipes can be applied to items in the world, items on a [[Mechanical Belt]], and items on a [[Depot]].
 
 **Warning:** passing incompatible items through bulk blasting, such as your tools or smoking recipes, will **incinerate** them. This can be disastrous if you're not careful, or useful for quick item disposal. Filters can help control which items get extracted to be bulk blasted.
 
