@@ -1,4 +1,5 @@
-Stress requirement: **4 SU** per RPM
+**Stress requirement: [4 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM <br>
+**Power connections: [[Cogwheel]] and [[Shaft]]**, from side and bottom respectively
 
 The Millstone is a more basic equivalent of the [[Crushing Wheels]], capable of applying milling recipes to any items inserted into it. A Millstone can be powered by a shaft from below or by a cogwheel from the side.
 
