@@ -12,7 +12,7 @@ Conveyors
 * [Shaft](#Shaft)
 * [Cogwheels](#Cogwheel)
 * [Belts](#Belt)
-* [Encased Belts](#Encased-Belt)
+* [Encased Chain Drives](#Encased-Chain-Drive)
 * [Gearbox](#Gearbox)
 * [Gearshift](#Gearshift)
 * [Clutch](#Clutch)
@@ -73,13 +73,13 @@ To place down belts you will need 2 shafts facing in the same direction. They ca
 
 [\[^\]](#Table-of-Contents)
 
-### Encased Belt
+### Encased Chain Drive
 
-Encased Belts will not transfer items, but are a bit more versatile than their normal counterpart when it comes to relaying rotation. You can connect any number of encased belts in a straight line to form a small network that will all relay the same rotation and speed. They will change their texture to visualize a proper connection if done correctly. This way you can also change the axis of rotation a little easier.
+Encased Chain Drives will not transfer items, but are a bit more versatile than their normal counterpart when it comes to relaying rotation. You can connect any number of encased chain drives in a straight line to form a small network that will all relay the same rotation and speed. They will change their texture to visualize a proper connection if done correctly. This way you can also change the axis of rotation a little easier.
 
-![Encased Belt GIF](https://cdn.discordapp.com/attachments/622867820170182676/690334847625200028/ezgif.com-crop_5.gif)
+![Encased Chain Drive GIF](https://cdn.discordapp.com/attachments/622867820170182676/690334847625200028/ezgif.com-crop_5.gif)
 
-The analog belt pulley is a more advanced version of an encased belt that also allows some change in speed. Read more on that [[here|Changing Gears#analog-belt-pulley]].
+The Adjustable Chain Gearshift is a more advanced version of an encased chain drive that also allows some change in speed. Read more on that [[here|Changing Gears#adjustable-chain-gearshift]].
 
 [\[^\]](#Table-of-Contents)
 
