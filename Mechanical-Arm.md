@@ -7,7 +7,7 @@ The **Mechanical Arm** is a block used for advanced item transport and sorting. 
 Mechanical Arms can be created through the following methods:
 | Recipe  | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/rM2QF4u.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>1 [Brass Casing](Casing)<br>3 [Brass Sheets](Brass)<br>1 [[Cogwheel]]<br>2 [[Electron Tubes]](Crafting-Components) | 1 Mechanical Arm |
+| <img src="https://i.imgur.com/rM2QF4u.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>1 [Brass Casing](Casing)<br>3 [Brass Sheets](Brass)<br>1 [[Cogwheel]]<br>2 [Electron Tubes](Crafting-Components) | 1 Mechanical Arm |
 
 ## Usage
 
