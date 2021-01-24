@@ -1,6 +1,6 @@
 **Stress requirement: [4 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM <br>
 **Power connection: [[Cogwheel]]**, from side<br>
-**Fluid connection: [[Pipe]]**, at each end
+**Fluid connection: [[Fluid Pipe]]**, at each end
 
 The **Mechanical Pump** is a necessary component for moving fluids with Create's fluid logistics system. It functions similarly to a [[Fluid Pipe]] and functions to push and pull fluids through connected pipes.
 
