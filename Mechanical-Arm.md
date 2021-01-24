@@ -18,6 +18,6 @@ Mechanical arms can be configured to take items from certain blocks (namely basi
 ### Modes
 
 Mechanical arms have three modes for how they order the input sources they access, which can be changed by scrolling on the side of the arm while holding a wrench. The mode does not matter if the arm has only one output.
-* Round Robin: place items in outputs in a cycle.
-* Forced Round Robin: as round robin, but stalls if the next output on the list is full.
-* Prefer First Target: prioritizes outputs by order of selection.
+* **Round Robin:** place items in outputs in a cycle.
+* **Forced Round Robin:** as round robin, but stalls if the next output on the list is full.
+* **Prefer First Target:** prioritizes outputs by order of selection.
