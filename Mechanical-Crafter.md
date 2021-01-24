@@ -1,4 +1,5 @@
-Stress requirement: **2 SU** per RPM for each unit
+**Stress requirement: [2 SU](Stress-Units,-Capacity-and-Impact)** per RPM for each unit
+**Power connection: [[Cogwheel]]**, from side.
 
 **Mechanical Crafters** are contraptions capable of automatically crafting items.
 
