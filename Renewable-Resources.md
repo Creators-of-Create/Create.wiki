@@ -13,10 +13,10 @@ Many methods of renewably obtaining resources begin with a cobblestone generator
 | Dirt | Yes, through mining traded podzol | Processing coarse dirt with a hoe or plough |
 | Dolomite | N/A (not present in vanilla Minecraft) | Smelting diorite |
 | Gabbro | N/A (not present in vanilla Minecraft) | Smelting granite |
-| [[Gold]] | Yes, dropped by zombified piglins and drowned or smelted from dropped/traded tools and armor | Washing red sand |
+| Gold | Yes, dropped by zombified piglins and drowned or smelted from dropped/traded tools and armor | Washing red sand |
 | Granite | Yes, by crafting from diorite and nether quartz | Compacting from red sand, flint, and lava |
 | Gravel | Yes, by bartering with piglins | Crushing Cobblestone |
-| [[Iron]] | Yes, dropped by zombies or smelted from dropped/traded tools and armor | Washing gravel |
+| Iron | Yes, dropped by zombies or smelted from dropped/traded tools and armor | Washing gravel |
 | Lava | No | Pumping from a pool of 10,000 lava |
 | Limesand | N/A (not present in vanilla Minecraft) | Crushing sand |
 | Limestone | N/A (not present in vanilla Minecraft) | Smelting limesand |
