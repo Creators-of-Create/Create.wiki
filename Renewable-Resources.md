@@ -5,39 +5,46 @@ Many methods of renewably obtaining resources begin with a cobblestone generator
 ## Renewable items in Create
 | Item  | Renewable in vanilla Minecraft? | Methods of obtaining in Create |
 | ------------- | ------------- | ------------- |
-| Andesite | No | Crafting from Cobblestone and Diorite |
-| [[Andesite Alloy]] | N/A (not present in vanilla Minecraft) | Crafting from Andesite and Iron |
-| Clay | Yes, thrown by Mason villagers to players with Hero of the Village effect | Crushing Gravel or washing Sand |
-| Coarse Dirt | No | Crafting from Dirt and Gravel |
-| Dead Bush | No | Washing Red Sand |
-| Diorite | No | Crafting from Cobblestone and Nether Quartz |
-| Dirt | Yes, through mining traded podzol | Processing Coarse Dirt with a hoe or plough |
-| Dolomite | N/A (not present in vanilla Minecraft) | Smelting Diorite |
-| Gabbro | N/A (not present in vanilla Minecraft) | Smelting Granite |
-| [[Gold]] | Yes, through Zombie Pigman or Drowned farms or smelting dropped/traded tools and armor | Washing Red Sand |
-| Granite | No | Crafting from Diorite and Nether Quartz
-| Gravel | No | Crushing Cobblestone |
-| [[Iron]] | Yes, through Zombie farms or smelting dropped/traded tools and armor | Washing Gravel |
-| Limesand | N/A (not present in vanilla Minecraft) | Crushing Sand |
-| Limestone | N/A (not present in vanilla Minecraft) | Smelting Limesand |
-| Nether Quartz | No | Crushing Prismarine Shards |
-| Red Sand | Yes, by trading with a Wandering Trader | Crushing or milling Granite or Terracotta |
-| Sand | Yes, by trading with a Wandering Trader | Crushing Gravel |
-| Weathered Limestone | N/A (not present in vanilla Minecraft) | Washing Limestone or crafting from Limestone and a Water Bucket |
+| Andesite | Yes, by crafting from cobblestone and diorite | Compacting from gravel, flint, and lava |
+| [[Andesite Alloy]] | N/A (not present in vanilla Minecraft) | Crafting from andesite and iron |
+| Clay | Yes, thrown by mason villagers to players with Hero of the Village effect | Crushing Gravel or washing Sand |
+| Dead Bush | No | Washing red sand |
+| Diorite | Yes, by crafting from cobblestone and nether quartz | Compacting from limesand, flint, and lava |
+| Dirt | Yes, through mining traded podzol | Processing coarse dirt with a hoe or plough |
+| Dolomite | N/A (not present in vanilla Minecraft) | Smelting diorite |
+| Gabbro | N/A (not present in vanilla Minecraft) | Smelting granite |
+| [[Gold]] | Yes, dropped by zombified piglins and drowned or smelted from dropped/traded tools and armor | Washing red sand |
+| Granite | Yes, by crafting from diorite and nether quartz | Compacting from red sand, flint, and lava |
+| Gravel | Yes, by bartering with piglins | Crushing Cobblestone |
+| [[Iron]] | Yes, dropped by zombies or smelted from dropped/traded tools and armor | Washing gravel |
+| Lava | No | Pumping from a pool of 10,000 lava |
+| Limesand | N/A (not present in vanilla Minecraft) | Crushing sand |
+| Limestone | N/A (not present in vanilla Minecraft) | Smelting limesand |
+| Nether Quartz | Yes, by bartering with piglins | Crushing prismarine shards |
+| Obsidian | Yes, by bartering with piglins | Washing magma blocks
+| Red Sand | Yes, by trading with a wandering trader | Crushing or milling granite or terracotta |
+| Sand | Yes, by trading with a wandering trader | Crushing gravel |
+| Weathered Limestone | N/A (not present in vanilla Minecraft) | Washing limestone or crafting from limestone and a water bucket |
 
 ## Non-renewable items in Create
 The following items are not renewable in Create or vanilla:
 * All ore blocks
 * Beacons
+* Blaze Cakes
 * [[Brass]]
+* Chromatic Compound
+* Cinder Flour
 * Cobwebs
 * [[Copper]]
 * Diamonds
 * Enchanted Golden Apples
 * Iron/Golden/Diamond Horse Armor
+* Lodestones
+* Netherite
 * Netherrack
+* Refined Radiance
 * Scoria
+* Shadow Steel
 * Shulker Boxes
 * Sponges
-* Soul sand
 * [[Zinc]]
