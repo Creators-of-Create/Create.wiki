@@ -8,11 +8,17 @@ The mixer is powered by an internal [[cogwheel|Generate-and-Convey#cogwheel]], a
 
 In order to function, the Mixer requires a **[[minimum speed|Changing-Gears]]** to be provided by its power source. Mixers will also process ingredients faster the more speed they are given.
 
-## Mixing
+## Obtaining
+Mixers can be created through the following methods:
+| Recipe  | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://i.imgur.com/jSJo9JS.png" width="250"> | **Crafting:**<br>1 [Andesite Casing](Casing)<br>1 [[Andesite Alloy]]<br>2 [Cogwheels](Cogwheel)<br>1 Whisk | 1 [[Mechanical Mixer]] |
 
+## Usage
+### Mixing
 The Mixer can apply the following recipes. Some of these recipes require the basin to be heated underneath by a [[Blaze Burner]].
 
-### Mixing recipes
+#### Mixing recipes
 | Input | [Heating](Blaze-Burner) | Output |
 | ------------- | ------------- | ------------- |
 | 1 Andesite <br> 1 [Iron Nugget](Iron) | | 1 Andesite Alloy |
@@ -24,9 +30,10 @@ The Mixer can apply the following recipes. Some of these recipes require the bas
 | 1 [Crushed Copper Ore](Copper) <br> 1 [Crushed Zinc Ore](Zinc) | Heated | 2 [Crushed Brass](Brass) |
 | 1 Stone or Cobblestone (any type) | [Super-Heated](Blaze-Cake) | 50 mB Lava |
 
+### Shapeless Crafting
 The Mechanical Mixer can also apply any multi-item shapeless recipe (other than those that can be applied through [compacting](Mechanical-Press)) to its ingredients.
 
-### Shapeless crafting recipes
+#### Shapeless crafting recipes
 | Input | Output |
 | ------------- | ------------- |
 | 1 Paper <br> 1 Creeper Head | 1 Banner Pattern (Creeper Charge) |
