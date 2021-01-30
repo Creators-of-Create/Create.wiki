@@ -65,13 +65,13 @@ The Press will automatically process any valid recipe it detects inside the basi
 | 4 Nether Bricks | 1 Nether Bricks (block) |
 | 4 Nether Quartz | 1 Block of Quartz |
 | 4 Planks (any type) | 1 Crafting Table |
-| 4 Popped Chorus Fruit | 1 Purpur Block |
+| 4 Popped Chorus Fruit | 4 Purpur Blocks |
 | 4 Prismarine Shards | 1 Prismarine |
 | 4 Rabbit Hide | 1 Leather |
 | 4 Red Sand | 1 Red Sandstone |
-| 4 Red Sandstone | 1 Cut Red Sandstone |
+| 4 Red Sandstone | 4 Cut Red Sandstone |
 | 4 Sand | 1 Sandstone |
-| 4 Sandstone | 1 Cut Sandstone |
+| 4 Sandstone | 4 Cut Sandstone |
 | 4 Scoria | 4 Polished Scoria |
 | 4 Snowballs | 1 Snow Block |
 | 4 Stone | 1 Stone Bricks |
