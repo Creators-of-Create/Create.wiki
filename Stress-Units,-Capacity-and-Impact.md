@@ -9,8 +9,10 @@ Now that we have [[Rotation|Generate and Convey]] and [[Speed|Changing Gears]] c
 | Generator  | Stress capacity | Speed |
 | ------------- | ------------- | ------------- |
 | [[Creative Motor]] | 16384 SU per RPM | -256 to 256 RPM |
-| [[Encased Fan]] | 16 SU per RPM | 4 RPM |
+| [[Encased Fan]] | 16 SU per RPM (64 SU total) | 4 RPM |
 | [[Furnace Engine]] | 1024 SU per RPM | 16 or 32 RPM |
+| [[Hand Crank]] | 8 SU per RPM (256 SU total) | 32 RPM |
+| [[Valve Handle]] | 8 SU per RPM (128 SU total) | 16 RPM |
 | [[Windmill Bearing]] | 512 SU per RPM | 1 to 16 RPM |
 | [[Waterwheel]] | 16 SU per RPM | 6, 8, 10, 12, or 16 RPM |
 
