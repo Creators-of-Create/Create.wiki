@@ -147,7 +147,8 @@ Will display the second text box immediately after the first one disappears.
 ### Useful Data Types
 Ponder instruction require the use of various data types, some of which are re-used from standard modding practice:
 * **`BlockPos`** represents an xyz grid position in the world.  
-`util.grid` provides helper methods to quickly instantiate block positions.
+`util.grid` provides helper methods to quickly instantiate block positions.  
+**Inspect mode** in Ponder UI will display the grid position of selected blocks.
 
 * **`Vec3d`** represents a floating-point xyz position in the world. (`Vector3d` in 1.16+)  
 `util.vector` provides helper methods to quickly instantiate vectors.
