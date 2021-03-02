@@ -37,7 +37,8 @@ Ensure that your schematic will not be shown from an awkward angle in the Scene.
 
 Once the schematic is prepared and saved, move it from your standard schematic folder to a suitable location inside the ponder resource folder:  
 ->   **`src/main/resources/ponder/`**`<category>/<scene_name>.nbt`<br><br>
-Where `<category>` and `<scene_name>` are up to the editor to decide. The names are only relevant to keep things organized. Mind that inside Minecrafts resource system, only lowercase letters and underscores are allowed. Something like `My Category/My Scene.nbt` should be better off as `my_category/my_scene.nbt`  
+Where `<category>` and `<scene_name>` are up to the editor to decide. The names are only relevant to keep things organized. Mind that inside Minecrafts resource system, only lowercase letters and underscores are allowed.  
+Something like `My Category/My Scene.nbt` should be better off as `my_category/my_scene.nbt`  
 
 **Note**: Changes to Schematic files require a **Resource Reload**. It can be triggered by either re-launching or pressing [**F3**]+[**T**] in-game.
 
