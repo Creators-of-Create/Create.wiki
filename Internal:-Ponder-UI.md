@@ -144,7 +144,7 @@ Will display the second text box immediately after the first one disappears.
 <br>
 
 ### Useful Data Types
-Ponder instruction require the use of various data types, some of which are re-used from standard modding practice:
+Ponder instructions require the use of various data types, some of which are re-used from standard modding practice:
 * **`BlockPos`** represents an xyz grid position in the world.  
 `util.grid` provides helper methods to quickly instantiate block positions.  
 **Inspect mode** in Ponder UI will display the grid position of selected blocks.
