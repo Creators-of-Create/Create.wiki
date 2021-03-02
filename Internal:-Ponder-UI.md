@@ -13,7 +13,7 @@ At the core of a Ponder Scene lies a [Schematic](create-schematics). It provides
 Schematics used by ponder can be found at `src/main/resources/ponder` and will be shipped with the mods' jar on release. Any users' ponder library cannot be updated live, they are packed and baked into each version of the Create mod.<br><br>
 ![](https://i.imgur.com/AeqPBxe.png)
 
-This is a **Scene**. If more scenes are registered to this item, the player will be able to navigate to them using the buttons below.  
+This is a **Scene**. If more scenes are registered to this item, the player will be able to navigate to them using the buttons at the bottom.  
 In order to give the scene more than a static view of the structure you build, a **Storyboard** has to be created.  
 Storyboards are simplified java code, which queue **Instructions** on a scene. Upon opening the Ponder UI the script is assigned to, the instructions will then be executed in the order they were created in. In the above example, the storyboard created a text window, and made the gantry carriage animate to move along the x-Axis.  
 
