@@ -118,7 +118,7 @@ To load the updated storyboard into Ponder UI, simply press [**Shift**]+[**S**] 
 
 ### Blocking and Non-Blocking Instructions 
 * `scene.idle(t)` is a _Blocking Instruction_. Everything queued after this call will not be executed until this instruction has finished. (after `t` ticks)  
-* `scene.showText(t)` and currently all others are _Non-Blocking Instructions_. Even though this text window will appear for a set duration (`t` ticks), instructions queued after this one will still be executed immediately after.  
+* `scene.showText(t)` and currently all others are _Non-Blocking Instructions_. Even though this text window will appear for a set duration (`t` ticks), instructions queued after this one will still be executed immediately after this text window is created.  
 
 Example:
 ```java
