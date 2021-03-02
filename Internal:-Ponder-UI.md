@@ -148,10 +148,17 @@ Will display the second text box immediately after the first one disappears.
 Ponder instruction require the use of various data types, some of which are re-used from standard modding practice:
 * **`BlockPos`** represents an xyz grid position in the world.  
 `util.grid` provides helper methods to quickly instantiate block positions.
+
 * **`Vec3d`** represents a floating-point xyz position in the world. (`Vector3d` in 1.16+)  
 `util.vector` provides helper methods to quickly instantiate vectors.
+
 * **`Selection`** represents a collection of positions to target multiple blocks as a group.  
 `util.select` provides helper methods to quickly make a selection. Selections can also be added and subtracted from each other.
 
+* **`AxisAlignedBB`** represents an axis-aligned cuboid with floating-point position and size.
+
 * **`ElementLink<T>`** provides a placeholder for the scene objects created by instructions when the scene is actually played.  
-Some instructions require this link to act upon a specific element created by previous instructions.
+Some instructions require this link to act upon a specific element created by previous instructions.  
+
+* **`PonderPalette`** provides a set of specified colours to keep a consistent palette within ponder.  
+Text windows will use `PonderPalette.WHITE` by default.  
