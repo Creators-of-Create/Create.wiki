@@ -2,7 +2,7 @@
 **Stress capacity: [16 SU](Stress-Units%2C-Capacity-and-Impact)** per RPM at 4 RPM (as generator)<br>
 **Power connection: [[Shaft]]**, in the back
 
-The Encased Fan is a mechanical component added by Create that functions as a tool for moving entities and items, as a generator, and as an essential component for bulk washing, bulk smelting, and bulk smoking.
+The **Encased Fan** is a mechanical component added by Create that functions as a tool for moving entities and items, as a generator, and as an essential component for bulk washing, bulk smelting, and bulk smoking.
 
 ## Obtaining 
 Encased Fans can be created through the following methods:
