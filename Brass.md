@@ -42,4 +42,4 @@ Brass can be used in the following recipes:
 | <img src="https://i.imgur.com/rM2QF4u.png" width="250"> | **Crafting:**<br>1 [[Andesite Alloy]]<br>1 [Brass Casing](Casing)<br>3 Brass Sheets<br>1 [[Cogwheel]]<br>2 [Electron Tubes](Crafting-Components) | 1 [[Mechanical Arm]] |
 | <img src="https://i.imgur.com/8E843H6.png" width="250"> | **Crafting:**<br>2 Brass Sheets<br>1 Planks (any type)<br>1 Redstone Torch | 2 [Redstone Links](Redstone-Link) |
 | <img src="https://i.imgur.com/CZZu6G5.png" width="250"> | **Crafting:**<br>1 Brass Sheet<br>1 [Electron Tube](Crafting-Components)<br>1 [[Fluid Pipe]] | 1 [[Smart Fluid Pipe]] |
-| <img src="https://i.imgur.com/kV0tnNl.png" width="250"> | **Crafting:**<br>2 Brass Ingots<br>1 Obsidian<br>2 [[Refined Radiance]]<br>2 White Stained Glass Panes | 1 [[Wand of Symmetry]] |
+| <img src="https://i.imgur.com/kV0tnNl.png" width="250"> | **Crafting:**<br>2 Brass Ingots<br>1 Obsidian<br>2 [Refined Radiance](Create's-Materials)<br>2 White Stained Glass Panes | 1 [[Wand of Symmetry]] |
