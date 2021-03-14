@@ -6,7 +6,7 @@ The **Item Drain** is used in fluid logistics to apply draining recipes. It func
 Item Drains can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/789952461036191784/unknown.png" width="250"> | **Crafting:**<br>1 [Copper Casing](Casing)<br>1 Iron Bars | 1 Item Drain |
+| <img src="https://i.imgur.com/zbtk9TE.png" width="250"> | **Crafting:**<br>1 [Copper Casing](Casing)<br>1 Iron Bars | 1 Item Drain |
 
 ## Usage
 An item drain can store 1000 mB of any fluid, which can be removed by a [[Mechanical Pump]]. If an item containing a fluid passes over the drain (whether placed by a player or thrown by a belt), a draining recipe will be applied automatically and the item will exit the drain on the opposite side of the one it was added from. This allows for an additional functionality of belt intersections.
