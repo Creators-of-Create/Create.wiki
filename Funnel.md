@@ -18,7 +18,7 @@ Andesite Funnels can be created through the following methods:
 Brass Funnels can be created through the following methods:
 | Method | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/789936611169271895/unknown.png" width="250"> | **Crafting:**<br>2 [Brass Ingots](Brass)<br>1 Dried Kelp<br>1 [Electron Tube](Crafting-Components) | 2 Brass Funnels |
+| <img src="https://i.imgur.com/FIxZGja.png" width="250"> | **Crafting:**<br>2 [Brass Ingots](Brass)<br>1 Dried Kelp<br>1 [Electron Tube](Crafting-Components) | 2 Brass Funnels |
 
 ## Usage
 
