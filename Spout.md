@@ -8,7 +8,7 @@ The **Spout** is an item used in fluid logistics to apply filling recipes. It fu
 Spouts can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://cdn.discordapp.com/attachments/701916216138137671/789943845056020540/unknown.png" width="250"> | **Crafting:**<br>1 [Copper Nugget](Copper)<br>1 Dried Kelp<br>1 [[Fluid Tank]] | 1 Spout |
+| <img src="https://i.imgur.com/p6zyZey.png" width="250"> | **Crafting:**<br>1 [Copper Nugget](Copper)<br>1 Dried Kelp<br>1 [[Fluid Tank]] | 1 Spout |
 
 ## Usage
 
