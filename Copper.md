@@ -1,26 +1,19 @@
 **Copper** is a material generated as an ore in the world around surface level. It is used to make [[Brass]] and as an ingredient for various components. Six forms of copper exist: **Copper Blocks**, **Copper Ingots**, **Copper Nuggets**, **Copper Ore**, **Copper Sheets**, and **Crushed Copper**.
 
 ## Obtaining
-### Obtaining Copper Blocks
-Copper Blocks can be created through the following methods:
-| Recipe | Input | Output |
-| ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/cdOf9EN.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Copper Ingots | 1 Copper Block |
+Copper Blocks, Ingots, and Nuggets can be freely crafted back and forth, and can be obtained through the following methods:
 
 ### Obtaining Copper Ingots
 Copper Ingots can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/hGtHkPv.png" width="250"> | **Crafting or [Compacting](Mechanical-Press):**<br>9 Copper Nuggets | 1 Copper Ingot |
 | | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Copper Ore | 1 Copper Ingot |
 | | **Smelting, Blasting, or [Bulk Blasting](Encased-Fan):**<br>1 Crushed Copper | 1 Copper Ingot |
-| <img src="https://i.imgur.com/Cu7lqGX.png" width="250"> | **Crafting:**<br>1 Copper Block | 9 Copper Ingots |
 
 ### Obtaining Copper Nuggets
 Copper Nuggets can be created through the following methods:
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/dJsJ6zs.png" width="250"> | **Crafting:**<br>1 Copper Ingot | 9 Copper Nuggets |
 | | **[Bulk Washing](Encased-Fan):**<br>1 Crushed Copper | 10 Copper Nuggets <br> 5 additional Copper Nuggets (50% chance each) |
 
 ### Obtaining Copper Ore
