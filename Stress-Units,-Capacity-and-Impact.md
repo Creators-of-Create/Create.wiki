@@ -14,7 +14,7 @@ Now that we have [[Rotation|Generate and Convey]] and [[Speed|Changing Gears]] c
 | [[Hand Crank]] | 8 SU per RPM (256 SU total) | 32 RPM |
 | [[Valve Handle]] | 8 SU per RPM (128 SU total) | 16 RPM |
 | [[Windmill Bearing]] | 512 SU per RPM | 1 to 16 RPM |
-| [[Waterwheel]] | 16 SU per RPM | 6, 8, 10, 12, or 16 RPM |
+| [[Waterwheel]] | 16 SU per RPM | 6 to 20 RPM |
 
 ### List of Consumers by stress requirement
 
