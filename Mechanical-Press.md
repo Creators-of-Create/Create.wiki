@@ -39,6 +39,8 @@ The Press will automatically process any valid recipe it detects inside the basi
 | Input  | Output |
 | ------------- | ------------- |
 | 2 Flint<br>1 Gravel<br>100 mB Lava | 1 Andesite |
+| 250 mB [Chocolate](Fluids) | 1 [Bar of Chocolate](Food) |
+| 1 [Cinder Flour](Ingredients)<br>1 Egg<br>1 Sugar | 1 [Blaze Cake Base](Blaze-Cake) |
 | 2 Flint<br>1 Limesand<br>100 mB Lava | 1 Diorite |
 | 2 Flint<br>1 Red Sand<br>100 mB Lava | 1 Granite |
 
