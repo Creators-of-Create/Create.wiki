@@ -2,11 +2,11 @@
 **Speed requirement: 32 RPM**<br>
 **Power connection: [[Cogwheel]]**, from side
 
-The Mechanical Mixer applies **shapeless crafting** to ingredients. It requires a [[Basin]] one space underneath it to work, and will automatically process the Basin's ingredients as soon as they make a valid recipe.
+The **Mechanical Mixer** applies mixing recipes, shapeless crafting recipes, and brewing recipes. It requires a [[Basin]] one space underneath it to work, and will automatically process the Basin's ingredients as soon as they make a valid recipe.
 
 The mixer is powered by an internal [[cogwheel|Generate-and-Convey#cogwheel]], and will behave as one to any adjacent components, relaying and reversing rotation sideways.
 
-In order to function, the Mixer requires a **[[minimum speed|Changing-Gears]]** to be provided by its power source. Mixers will also process ingredients faster the more speed they are given.
+In order to function, the Mixer requires a [[minimum speed|Changing-Gears]] of 32 RPM to be provided by its power source. Mixers will also process ingredients faster the more speed they are given.
 
 ## Obtaining
 Mixers can be created through the following methods:
@@ -29,6 +29,9 @@ The Mixer can apply the following recipes. Some of these recipes require the bas
 | 1 [Polished Rose Quartz](Create's-Materials#Other-Materials) <br> 3 [Powdered Obsidian](Create's-Materials#Other-Materials) <br> 3 Glowstone Dust | [Super-Heated](Blaze-Cake) | 1 [Chromatic Compound](Create's-Materials#Other-Materials) |
 | 1 [Crushed Copper Ore](Copper) <br> 1 [Crushed Zinc Ore](Zinc) | Heated | 2 [Crushed Brass](Brass) |
 | 1 Stone or Cobblestone (any type) | [Super-Heated](Blaze-Cake) | 50 mB Lava |
+
+### Brewing
+When heated by a [[Blaze Burner]], a Mixer can apply any brewing stand recipe, taking 1000 mB of the corresponding fluid for each ingredient.
 
 ### Shapeless Crafting
 The Mechanical Mixer can also apply any multi-item shapeless recipe (other than those that can be applied through [compacting](Mechanical-Press)) to its ingredients.
