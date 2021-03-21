@@ -42,12 +42,12 @@ These recipes can be applied to items in the world, items on a [[Mechanical Belt
 | 1 [Crushed Zinc Ore](Zinc) | 10 [Zinc Nuggets](Zinc) <br> 5 additional Zinc Nuggets (50% chance each) |
 | 1 Glass (stained) | 1 Glass (clear) |
 | 1 Glass Pane (stained) | 1 Glass Pane (clear) |
-| 1 Gravel | 1 Flint (25% chance) <br> 1 Iron Nugget (12% chance) |
+| 1 Gravel | 1 Flint (25% chance) <br> 1 Iron Nugget (12.5% chance) |
 | 1 Ice | 1 Packed Ice |
 | 1 [Limestone](Create's-Materials) | 1 [Weathered Limestone](Create's-Materials) |
 | 1 Magma Block | 1 Obsidian |
-| 1 Red Sand | 3 Gold Nuggets (12% chance each) <br> 1 Dead Bush (5% chance) |
+| 1 Red Sand | 3 Gold Nuggets (12.5% chance each) <br> 1 Dead Bush (5% chance) |
 | 1 Sand | 1 Clay Ball (25% chance) |
-| 1 Soul Sand | 4 Nether Quartz (12% chance each) <br> 1 Gold Nugget (2% chance) |
+| 1 Soul Sand | 4 Nether Quartz (12.5% chance each) <br> 1 Gold Nugget (2% chance) |
 | 1 [[Wheat Flour]] | 1 [[Dough]] |
 | 1 Wool (dyed) | 1 Wool (white) |
