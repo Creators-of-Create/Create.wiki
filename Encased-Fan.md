@@ -33,7 +33,6 @@ These recipes can be applied to items in the world, items on a [[Mechanical Belt
 #### Bulk washing recipes
 | Input  | Output |
 | ------------- | ------------- |
-| 1 Bucket | 1 Water Bucket |
 | 1 Concrete Powder (any color) | 1 Concrete (same color) |
 | 1 [Crushed Brass](Brass)| 10 [Brass Nuggets](Brass) <br> 5 additional Brass Nuggets (50% chance each) |
 | 1 [Crushed Copper Ore](Copper) | 10 [Copper Nuggets](Copper) <br> 5 additional Copper Nuggets (50% chance each) |
