@@ -1,6 +1,7 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-The Create Team is currently fixing bugs for the previously released version 0.3. After a winter break, development may continue with more exciting content to have fun with.
+The Create Team is currently fixing bugs for the previously released version 0.3.1. After a short break, development on a 0.4 content update may begin!  
+After 0.3.1+, the 1.15 based version of Create will no longer receive content updates.
 
 As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
@@ -19,16 +20,15 @@ _Not yet supported_
 
 Mojang announced some exciting stuff for 1.17, one might wonder if Create can already exist for the snapshots. Sadly, in the world of mods, everything takes some time to settle. Even after the full release of Mojangs next update, it'll be a while until you see Create and your other favourite mods show up as compatible.
 
-### Minecraft 1.15 & 1.16
+### Minecraft 1.16
 _Full support_  
 
-Forge 1.15.2 & 1.16.4 are wonderful places to develop on. These are currently our preferred versions to work with. Any updates are certainly going to be available here.
+Forge 1.16.4 is a wonderful place to develop on. These are currently our preferred versions to work with. Any updates are certainly going to be available here.
 
-### Minecraft 1.14
+### Minecraft 1.14 & 1.15
 _Partial support_  
 
-The Create project began on this version, much has changed in Forge compared to 1.12, and sadly the same is true compared to 1.15.
-This version of the game, despite some rumored performance instabilities, is generally wonderful and has gathered support from many mods over time. A fairly recent and very playable version of Create 0.2 is available for 1.14. Sadly, it will stay that way- Future content will stay on 1.15 and above for the reasons mentioned earlier. 
+Critical patches will still be backported to these versions, however no new content will be added to what existed at the time these were updated last.
 
 ### Minecraft 1.12, 1.7 and below
 _Not supported_  
