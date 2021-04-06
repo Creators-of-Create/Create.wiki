@@ -23,5 +23,6 @@
 ### Other Pages
 &nbsp; &nbsp; [Development Status](https://github.com/simibubi/Create/wiki/dev.status)<br>
 &nbsp; &nbsp; [Support Create](https://github.com/simibubi/Create/wiki/Supporting-the-Project)<br>
-&nbsp; &nbsp; [History](https://github.com/simibubi/Create/wiki/Changes)
+&nbsp; &nbsp; [History](https://github.com/simibubi/Create/wiki/Changes)<br>
+
 ---
