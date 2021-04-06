@@ -1,6 +1,18 @@
 The Create Project has gone through many iterations. You can find all of its changelogs here:
 
-* [0.3.1 - Think Bigger](0.3.1)
+---
+* **[Version 0.3.1 - Think Bigger](0.3.1)**
   * [Patch A](0.3.1a)
-* [0.3]
+* **[Iteration 0.3](0.3)**
+  * [Patch A](0.3a)
+  * [Patch B](0.3b)
+  * [Patch C](0.3c)
+  * [Patch D](0.3d)
   * [Patch E](0.3e)
+---
+* [Version 0.2.4](0.2.4)
+  * [Patch A](0.2.4a)
+  * [Patch B](0.2.4b)
+  * [Patch C](0.2.4c)
+  * [Patch D](0.2.4d)
+  * [Patch E](0.2.4e)
