@@ -18,5 +18,5 @@ The Create Project has gone through many iterations. You can find all of its cha
   * [Patch E](0.2.4e)
 * **[Iteration 0.2](0.2)**
 ---
-* **[Iteration 0.1](0.1)**
+* **[Iteration 0.1 - Contraptions & Logistics](0.1)**
 ---
