@@ -2,8 +2,8 @@ Welcome to the Create wiki!
 Here you will find out about all the details on the features of this mod.  
 If we haven't gotten around to document what you were looking for, consult the following:
 * The Mod **JEI** for showing the recipes and recipe types added in Create
-* The **in-game tooltips** of Create for description of the individual blocks and items
-* This [Collection of Videos](https://www.youtube.com/playlist?list=PLyADkcfPLU8ywCXZPaDbQ_JZJL0CGDN5Z) showcasing different aspects of the Mod
+* The **in-game Ponder System** of Create for description of the individual blocks and items
+* This [Collection of Videos](https://www.youtube.com/channel/UCrKV2QTuyGcv4E3eSJpBiYA/playlists) showcasing different aspects of the Mod
 * The [Feedback and Help](https://discordapp.com/invite/hmaD7Se) Channel for questions and suggestions.
 
 ### Core Features
@@ -24,3 +24,4 @@ We will be forever grateful for any bugs, enhancements and suggestions posted on
 ### Other Pages
 * [Development Status](https://github.com/simibubi/Create/wiki/dev.status)
 * [Support Create](https://github.com/simibubi/Create/wiki/Supporting-the-Project)
+* [History](https://github.com/simibubi/Create/wiki/Changes)
