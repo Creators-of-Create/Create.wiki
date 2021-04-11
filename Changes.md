@@ -3,6 +3,7 @@ The Create Project has gone through many iterations. You can find all of its cha
 ---
 * **[Version 0.3.1 - Think Bigger](0.3.1)**
   * [Patch A](0.3.1a)
+  * [Patch B](0.3.1b)
 * **[Iteration 0.3 - Fluids & Locomotion](0.3)**
   * Patch A
   * Patch B
