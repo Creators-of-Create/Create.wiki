@@ -1,10 +1,10 @@
 Sometimes the Create mod might not work quite the way you expect it to.  
 Here is a list of some of the most common issues you can easily fix yourself. Also check if you are still running an [up-to-date version](https://www.curseforge.com/minecraft/mc-mods/create/files) of the mod.
 <br><br>
-> ## [The textures of some Creates' blocks are just a solid color]()  
+> ## [The textures of some Create blocks are just a solid color]()  
 This is a compatibility issue between Create and Optifine. Fix it by disabling **Anti-Aliasing** and **Anisotropic Filtering** in your Graphics settings.
 <br><br>
-> ## [The Player does not collide with any of the moving block contraptions]()  
+> ## [The player does not collide with any of the moving block contraptions]()  
 This is a compatibility issue between Create and Optifine. Fix it by using a new **1.16.5**-based version of Optifine; it should work even if your game instance is still running on 1.16.4.
 <br><br>
 > ## ["Incomplete set of tags received from server."]()  
