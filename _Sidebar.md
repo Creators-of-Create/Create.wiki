@@ -6,12 +6,9 @@
 &nbsp; &nbsp; [[Changing Gears|Changing Gears]]<br>
 &nbsp; &nbsp; [[Stress Units|Stress Units, Capacity and Impact]]<br>
 &nbsp; &nbsp; [[Materials|Create's Materials]]<br>
-&nbsp; &nbsp; [[Moving Contraptions|]]<br>
 &nbsp; &nbsp; [[Rotating Appliances|]]<br>
-&nbsp; &nbsp; [[Component Index|]]
 
 ### Logistics
-&nbsp; &nbsp; [[Item Transfer|]]<br>
 &nbsp; &nbsp; [[Redstone Utility|]]
 
 ### Modules
@@ -21,6 +18,7 @@
 
 ---
 ### Other Pages
+&nbsp; &nbsp; [[Troubleshooting]]<br>
 &nbsp; &nbsp; [Development Status](https://github.com/simibubi/Create/wiki/dev.status)<br>
 &nbsp; &nbsp; [Support Create](https://github.com/simibubi/Create/wiki/Supporting-the-Project)<br>
 &nbsp; &nbsp; [History](https://github.com/simibubi/Create/wiki/Changes)<br>
