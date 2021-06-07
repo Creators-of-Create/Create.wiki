@@ -22,6 +22,7 @@ We will be forever grateful for any bugs, enhancements and suggestions posted on
 
 ---
 ### Other Pages
+* [[Common Issues|Troubleshooting]]
 * [Development Status](https://github.com/simibubi/Create/wiki/dev.status)
 * [Support Create](https://github.com/simibubi/Create/wiki/Supporting-the-Project)
 * [History](https://github.com/simibubi/Create/wiki/Changes)
