@@ -1,7 +1,6 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-The Create Team is currently fixing bugs for the previously released version 0.3.1. After a short break, development on a 0.4 content update may begin!  
-After 0.3.1+, the 1.15 based version of Create will no longer receive content updates.
+The Create Team is currently working on 0.4, 0.3.2 and preparing for a smooth transition to Minecraft 1.17. Stay tuned for updates!
 
 As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
