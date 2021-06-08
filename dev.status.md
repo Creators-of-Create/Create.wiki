@@ -13,7 +13,8 @@ Before you start looking for your desired version and end up disappointed in our
 * Create is not finished. Despite being out there for over a year now, our ambitions are still massive, and the mod is far from finished. This means that next to all the bug-fixing and version support, our team is still occupied with design and implementation of new exciting features.
 * We all play the game, too, and we are aware of what old and new game versions exist. If there is a recent version we do not support, then porting work has most likely already begun, or we are holding back and preparing for a smooth transition. If there is an older version you want us to support, then we have to ask you to reconsider and look at it from our perspective.
 
-Thank you for understanding. =)
+
+
 
 ### Minecraft 1.17
 _Not yet supported_  
