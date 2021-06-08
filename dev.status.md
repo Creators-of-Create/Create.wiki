@@ -8,7 +8,7 @@ As with any update, we sadly cannot give out ETA's for upcoming releases. We are
 ### Supported Game Versions
 
 Before you start looking for your desired version and end up disappointed in our decisions, please consider the following:
-* Our planning and decision making concerning supported versions is not arbitrary or without experienced reasoning. If there is a version we do not support it is not because we are lazy or because we like to mess with you. Please don't be childish.
+* Our planning and decision making concerning supported versions is not arbitrary or without experienced reasoning. If there is a version we do not support it is not because we are lazy or because we like to mess with you. 
 * The sad reality is: development takes time, a lot of time. And nobody has much of it. The time that goes into Create, is sourced only from the valuable free time of our team members. It is a non-profit occupation, making it a miracle that this project can exist in the first place. You can be reassured that we think twice about what best to work on with our limited resources. 
 * Create is not finished. Despite being out there for almost a year now, our ambitions are still massive, and the mod is far from finished. This means that next to all the bug-fixing and version support, our team is still occupied with design and implementation of new exciting features.
 * We all play the game, too, and we are aware of what old and new game versions exist. If there is a recent version we do not support, then porting work has most likely already begun, or we are holding back and preparing for a smooth transition. If there is an older version you want us to support, then we have to ask you to reconsider and look at it from our perspective.
@@ -33,8 +33,8 @@ Critical patches will still be backported to these versions, however no new cont
 ### Minecraft 1.12, 1.7 and below
 _Not supported_  
 
-Yes, the player base is still large. Yes, the pool of mods is massive. We know it, we've heard it, you are not wrong!  
-The issues we'd run into just from a technical standpoint make a backport almost unimaginably complex and costly. In case that does not mean anything to you, have some philosophical thoughts about it. 
+1.12's player base is still large and the pool of mods is massive. We are aware of this, and yet we decide not to put time into back-porting Create. 
+The issues we'd run into just from a technical standpoint make a back-port almost unimaginably complex and costly. In case that does not convince you, have some philosophical thoughts about it: 
 
 * Playing modpacks on 1.12 and earlier versions is extremely fun, they have made history! None of the earlier versions really need Create, it was a different time with different standards. If all mods were on all versions, there would be no nostalgia, and it would be the same exact experience everytime. I'm sure you started playing mods to to avoid running into that exact issue.  
 Please welcome a change of line-ups for different versions, it does more good than you think! 
@@ -43,7 +43,7 @@ Please welcome a change of line-ups for different versions, it does more good th
 * Consider looking through the mods you think you'll miss in future versions, they might be working on moving forward as well! 
 
 We know we cannot convince you, you want it here and you want it now. But it is not happening, there is no good reason to from our perspective.  
-Feel free to hold a grudge against our progressive stance, but please grow up and stop spamming us about it.
+Thank you for understanding.
 
 ### Fabric API
 _Not supported_  
