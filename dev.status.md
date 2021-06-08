@@ -48,11 +48,7 @@ Feel free to hold a grudge against our progressive stance, but please grow up an
 ### Fabric API
 _Not supported_  
 
-Fabric has a wonderful community, and is a great platform for what it is.  
-We know of Forge's controversies and do not condone some of the toxicity that is known from its loudest members. However we also don't think its justified to blame and neglect an entire community for it.  
-Either way, we think Forge is the best platform to develop Create on, due to the nature of the mod and our plans for interactions. 
-
-Fabric support would be fantastic too, but it does not seem realistic for us to ever make it happen. The reason we cannot support it are simply the points made in the introduction. There is no time, you can have one or the other- or find us more devs ;)
+Fabric support would be fantastic, but it does not seem realistic for us to ever make it happen. The reason we cannot support it are simply the points made in the introduction. There is no time, you can have one or the other- or find us more devs ;)
 
 
 
