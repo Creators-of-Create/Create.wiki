@@ -1,7 +1,7 @@
 The Create Project has gone through many iterations. You can find all of its changelogs here:
 
 ---
-* **Version 0.3.2 - _In Progress..._**
+* **[Version 0.3.2 - Finely Tuned](0.3.2)**
 * **[Version 0.3.1 - Think Bigger](0.3.1)**
   * [Patch A](0.3.1a)
   * [Patch B](0.3.1b)
