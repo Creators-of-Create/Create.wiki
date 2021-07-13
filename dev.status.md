@@ -18,7 +18,7 @@ Before you start looking for your desired version and end up disappointed in our
 ### Minecraft 1.17
 _Not yet supported_  
 
-Mojang announced some exciting stuff for 1.17, one might wonder if Create can already exist for the snapshots. Sadly, in the world of mods, everything takes some time to settle. Even after the full release of Mojangs next update, it'll be a while until you see Create and your other favourite mods show up as compatible.
+Mojang introduced some exciting stuff in 1.17, one might wonder if Create can already exist for this new version. Sadly, in the world of mods, everything takes some time to settle. It'll be a while until you see Create and your other favourite mods show up as compatible, but we are doing everything we can to make Create available soon after its dependencies will be.
 
 ### Minecraft 1.16
 _Full support_  
