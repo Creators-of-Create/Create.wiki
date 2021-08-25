@@ -6,15 +6,12 @@ If we haven't gotten around to document what you were looking for, consult the f
 * This [Collection of Videos](https://www.youtube.com/channel/UCrKV2QTuyGcv4E3eSJpBiYA/playlists) showcasing different aspects of the Mod
 * The [Feedback and Help](https://discordapp.com/invite/hmaD7Se) Channel for questions and suggestions.
 
-### Core Features
+### Player Guides
 * [[The Basics of Rotation in Create]]
 * [Stress Units, Capacity and Impact](https://github.com/Creators-of-Create/Create/wiki/Stress-Units,-Capacity-and-Impact)
-* [[Materials|Create's Materials]]
 
-### Feature Sets
+### The Schematic System
 * [[Create Schematics]]
-* [[Create Curiosities]]
-* [[Create Palettes]]
 
 ### For Developers
 * [[Creating Add-ons]]
