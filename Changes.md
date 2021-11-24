@@ -7,6 +7,7 @@ The Create Project has gone through many iterations. You can find all of its cha
   * [Patch C](0.3.2c)
   * [Patch D](0.3.2d)
   * [Patch E & F](0.3.2e-&-f)
+  * [Patch G](0.3.2g)
 * **[Version 0.3.1 - Think Bigger](0.3.1)**
   * [Patch A](0.3.1a)
   * [Patch B](0.3.1b)
