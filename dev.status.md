@@ -1,6 +1,6 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-The Create Team is currently working on a version for Minecraft 1.17.1. Stay tuned for updates!
+The Create Team is currently working on new content for Create 0.4.x on Minecraft 1.18. Stay tuned for updates!
 
 As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
@@ -8,24 +8,18 @@ As with any update, we sadly cannot give out ETA's for upcoming releases. We are
 
 Before you start looking for your desired version and end up disappointed in our decisions, please consider the following:
 * Our planning and decision making concerning supported versions is not arbitrary or without experienced reasoning. If there is a version we do not support it is not because we are lazy or because we like to mess with you. 
-* The sad reality is: development takes time, a lot of time. And nobody has much of it. The time that goes into Create, is sourced only from the valuable free time of our team members. It is a non-profit occupation, making it a miracle that this project can exist in the first place. You can be reassured that we think twice about what best to work on with our limited resources. 
-* Create is not finished. Despite being out there for over a year now, our ambitions are still massive, and the mod is far from finished. This means that next to all the bug-fixing and version support, our team is still occupied with design and implementation of new exciting features.
+* Development takes time, a lot of time. And nobody has much of it. The time that goes into Create is sourced only from the valuable free time of our team members. It is a non-profit occupation, making it a miracle that this project can exist in the first place. You can be reassured that we think twice about what best to work on with our limited resources. 
+* Create is not finished. Despite being out there for over a year now, our ambitions are still massive, and the mod is not finished. This means that next to all the bug-fixing and version support, our team is still occupied with design and implementation of new exciting features.
 * We all play the game, too, and we are aware of what old and new game versions exist. If there is a recent version we do not support, then porting work has most likely already begun, or we are holding back and preparing for a smooth transition. If there is an older version you want us to support, then we have to ask you to reconsider and look at it from our perspective.
 
 
 
-
-### Minecraft 1.17
-_Not yet supported_  
-
-Mojang introduced some exciting stuff in 1.17, one might wonder if Create can already exist for this new version. Sadly, in the world of mods, everything takes some time to settle. It'll be a while until you see Create and your other favourite mods show up as compatible, but we are doing everything we can to make Create available soon after its dependencies will be.
-
-### Minecraft 1.16
+### Minecraft 1.18
 _Full support_  
 
-Forge 1.16.4 is a wonderful place to develop on. These are currently our preferred versions to work with. Any updates are certainly going to be available here.
+This is currently our preferred versions to work with. Any updates are certainly going to be available here.
 
-### Minecraft 1.14 & 1.15
+### Minecraft 1.14 & 1.15 & 1.16 & 1.17
 _Partial support_  
 
 Critical patches will still be backported to these versions, however no new content will be added to what existed at the time these were updated last.
@@ -33,16 +27,7 @@ Critical patches will still be backported to these versions, however no new cont
 ### Minecraft 1.12, 1.7 and below
 _Not supported_  
 
-1.12's player base is still large and the pool of mods is massive. We are aware of this, and yet we decide not to put time into back-porting Create. 
-The issues we'd run into just from a technical standpoint make a back-port almost unimaginably complex and costly. In case that does not convince you, have some philosophical thoughts about it: 
-
-* Playing modpacks on 1.12 and earlier versions is extremely fun, they have made history! None of the earlier versions really need Create, it was a different time with different standards. If all mods were on all versions, there would be no nostalgia, and it would be the same exact experience everytime. I'm sure you started playing mods to to avoid running into that exact issue.  
-Please welcome a change of line-ups for different versions, it does more good than you think! 
-* 1.14+ is a new era of modding. Much has changed, much will change. It is still going to have to find its bearings, but so did any of the prior versions. Give it some time to settle, modders, packmakers and players will discover the wonders of the new versions soon enough. During our current beta phase, we actually quite enjoy living in the niche.
-* Porting back hurts the new version more than it benefits the old one. I'm sure you've heard this countless times, but if no mods had ported forward and stopped supporting old versions, modded minecraft would be extremely detached from the main game, settled somewhere in the late beta versions with all its buggyness forever. We are actually quite proud to have heard from so many players which we have convinced to move forward or even return from a long break of playing the game! Every day the player-base shifts, the content will grow exponentially- you are just still a little too early to watch it take off.
-* Consider looking through the mods you think you'll miss in future versions, they might be working on moving forward as well! 
-
-We know we cannot convince you, you want it here and you want it now. But it is not happening, there is no good reason to from our perspective.  
+Create will never be available for versions prior to Minecraft 1.14. It is not feasible for our team to spend months on outdated and unsupported versions of Minecraft and Forge. 
 Thank you for understanding.
 
 ### Fabric API
