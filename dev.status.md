@@ -31,9 +31,10 @@ Create will never be available for versions prior to Minecraft 1.14. It is not f
 Thank you for understanding.
 
 ### Fabric API
-_Not supported_  
+_Supported_  
 
-Fabric support would be fantastic, but it does not seem realistic for us to ever make it happen. The reason we cannot support it are simply the points made in the introduction. There is no time, you can have one or the other- or find us more devs ;)
+While the content is developed primarily on Forge, there is a dedicated team of developers maintaining a Fabric port of Create.
+The github repository can be found [here](https://github.com/Fabricators-of-Create/Create)
 
 
 
