@@ -33,8 +33,8 @@ Thank you for understanding.
 ### Fabric API
 _Supported_  
 
-While the content is developed primarily on Forge, there is a dedicated team of developers maintaining a Fabric port of Create.
-The github repository can be found [here](https://github.com/Fabricators-of-Create/Create)
+While the content is developed primarily on Forge, there is a dedicated team of developers maintaining a Fabric port of Create.  
+Their Project Page can be found [here](https://www.curseforge.com/minecraft/mc-mods/create-fabric).
 
 
 
