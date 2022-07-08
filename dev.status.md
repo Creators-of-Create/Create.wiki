@@ -1,6 +1,7 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-The Create Team is currently working on new content for Create 0.4.x on Minecraft 1.18. Stay tuned for updates!
+We have just released [version 0.5](0.5.0)  
+The Create Team is currently working on patches and settling in for a port to 1.19. Stay tuned for updates!
 
 As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
@@ -12,7 +13,11 @@ Before you start looking for your desired version and end up disappointed in our
 * Create is not finished. Despite being out there for over a year now, our ambitions are still massive, and the mod is not finished. This means that next to all the bug-fixing and version support, our team is still occupied with design and implementation of new exciting features.
 * We all play the game, too, and we are aware of what old and new game versions exist. If there is a recent version we do not support, then porting work has most likely already begun, or we are holding back and preparing for a smooth transition. If there is an older version you want us to support, then we have to ask you to reconsider and look at it from our perspective.
 
+### Minecraft 1.19
+_Not yet supported_  
 
+The Create Team definitely plans to bring the mod to the wild update.  
+However, it will still be some time until the modding scene fully settles on this version.
 
 ### Minecraft 1.18
 _Full support_  
