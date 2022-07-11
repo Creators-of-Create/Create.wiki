@@ -1,7 +1,8 @@
 The Create Project has gone through many iterations. You can find all of its changelogs here:
 
 ---
-* **[Version 0.5 - Full Steam](0.5)**
+* **[Iteration 0.5 - Full Steam](0.5)**
+  * [Patch A](0.5a)
 ---
 * **[Version 0.4.1](0.4.1)**
 * **[Version 0.4](0.4)**
