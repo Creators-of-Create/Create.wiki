@@ -14,7 +14,7 @@ If we haven't gotten around to document what you were looking for, consult the f
 * [[Create Schematics]]
 
 ### For Developers
-* [[Creating Add-ons]]
+* [[Depending on Create]]
 * [[API Reference]]
 
 Thank you for playing, and stay tuned for all the new possibilities in future updates.
