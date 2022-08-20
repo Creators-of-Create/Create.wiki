@@ -10,10 +10,11 @@
 &nbsp; &nbsp; [[Create Schematics|Create Schematics]]<br>
 
 ### For Developers
-&nbsp; &nbsp; [[Creating Add-ons]]<br>
+&nbsp; &nbsp; [[Depending on Create]]<br>
 &nbsp; &nbsp; [[API Reference]]<br>
 
 ---
+
 ### Other Pages
 &nbsp; &nbsp; [[Troubleshooting]]<br>
 &nbsp; &nbsp; [[Development Status|dev.status]]<br>
