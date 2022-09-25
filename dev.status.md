@@ -1,7 +1,7 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-We have just released [version 0.5](0.5)  
-The Create Team is currently working on patches and settling in for a port to 1.19. Stay tuned for updates!
+We have just released [Patch E of version 0.5](0.5e), which is available for both 1.18 and 1.19!
+The Create Team is currently working on new features for 0.5.1. Stay tuned for updates!
 
 As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
@@ -14,10 +14,9 @@ Before you start looking for your desired version and end up disappointed in our
 * We all play the game, too, and we are aware of what old and new game versions exist. If there is a recent version we do not support, then porting work has most likely already begun, or we are holding back and preparing for a smooth transition. If there is an older version you want us to support, then we have to ask you to reconsider and look at it from our perspective.
 
 ### Minecraft 1.19
-_Not yet supported_  
+_Full support_  
 
-The Create Team definitely plans to bring the mod to the wild update.  
-However, it will still be some time until the modding scene fully settles on this version.
+All changes on the current development version (1.18) will be ported to this version.
 
 ### Minecraft 1.18
 _Full support_  
