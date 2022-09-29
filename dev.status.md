@@ -5,13 +5,9 @@ The Create Team is currently working on new features for 0.5.1. Stay tuned for u
 
 As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
-### Supported Game Versions
+## Supported Game Versions
 
-Before you start looking for your desired version and end up disappointed in our decisions, please consider the following:
-* Our planning and decision making concerning supported versions is not arbitrary or without experienced reasoning. If there is a version we do not support it is not because we are lazy or because we like to mess with you. 
-* Development takes time, a lot of time. And nobody has much of it. The time that goes into Create is sourced only from the valuable free time of our team members. It is a non-profit occupation, making it a miracle that this project can exist in the first place. You can be reassured that we think twice about what best to work on with our limited resources. 
-* Create is not finished. Despite being out there for over a year now, our ambitions are still massive, and the mod is not finished. This means that next to all the bug-fixing and version support, our team is still occupied with design and implementation of new exciting features.
-* We all play the game, too, and we are aware of what old and new game versions exist. If there is a recent version we do not support, then porting work has most likely already begun, or we are holding back and preparing for a smooth transition. If there is an older version you want us to support, then we have to ask you to reconsider and look at it from our perspective.
+
 
 ### Minecraft 1.19
 _Full support_  
