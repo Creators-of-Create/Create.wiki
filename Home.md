@@ -11,7 +11,7 @@ If this place isn't teaching what you were looking for, also try the following:
 * [[Common Issues|Troubleshooting]]
 * [[Development Status|dev.status]]
 * [[Support Create|Supporting the Project]]
-* [[History|Changes]]
+* [[Full Changelog of past versions|Changes]]
 * [[How to use Create Schematics|Create Schematics]]
 
 ### For Developers
