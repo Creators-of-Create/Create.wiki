@@ -1,11 +1,11 @@
 Having prepared a Schematic for placement, you are now ready to consult the Schematicannon for the construction.  
 For this Workflow you will need:
 
-* A deployed [Schematic](https://github.com/simibubi/Create/wiki/Schematic) x1  
-* [Schematicannon](https://github.com/simibubi/Create/wiki/Schematicannon) x1
-* **Chests** or other Inventories x1-4
-* **Gunpowder** (x1 for every 400 Blocks in the Schematic)
-* **Book** x1 (Optional)
+* A deployed Schematic
+* A Schematicannon
+* Chests or other Inventories
+* Gunpowder
+* A Book (Optional)
 
 **Note**: Blocks replaced by the Schematicannon will **not drop** any items. This thing is not a Quarry, folks!
 
@@ -22,7 +22,7 @@ _Top-Left: **Schematic** input, Top-Right: Material List printer, Center: Play/P
 
 * Start by putting your **Schematic** into the Schematic input slot. 
 * Insert the **Gunpowder** into the Gunpowder input slot. If you hover over the indicator, it will show the amount of blocks that can be placed with the given amount.
-* Adjust the [Placement Settings](https://github.com/simibubi/Create/wiki/Printing-a-Schematic#placement-settings) as needed.
+* Adjust the [[Placement Settings|Printing-a-Schematic#placement-settings]] as needed.
 * In order to find out which blocks will be necessary to print the structure, place the **Book** into the Material List printer slot.  
 You can also overwrite a written book at any point during the printing process.
 
