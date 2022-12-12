@@ -1,7 +1,7 @@
 Using the Schematic module you can scan a section of your world and save it as a `.nbt` file.  
 This way you can reproduce it or share the structure with others.  
 For this workflow you will need:
-* [Schematic and Quill](https://github.com/simibubi/Create/wiki/Schematic-and-Quill) x1
+* Schematic and Quill
 
 Craft yourself a **Schematic and Quill** and equip it in your main hand. 
 
