@@ -1,6 +1,6 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-We have just released [Patch E of version 0.5](0.5e), which is available for both 1.18 and 1.19!
+We have just released [Patch G of version 0.5](0.5g), which is available for both 1.18 and 1.19!
 The Create Team is currently working on new features for 0.5.1. Stay tuned for updates!
 
 As with any update, we sadly cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
