@@ -14,8 +14,13 @@ If this place isn't teaching what you were looking for, also try the following:
 * [[Full Changelog of past versions|Changes]]
 * [[How to use Create Schematics|Create Schematics]]
 
+### For Translators
+* [Localisation Guide](https://github.com/Creators-of-Create/Create/blob/mc1.18/dev/src/main/resources/assets/create/lang/Localization%20Readme.md)
+
 ### For Developers
 * [[Useful Tags]]
 * [[Depending on Create]]
 * [[API Reference]]
 
+
+<br><br>
