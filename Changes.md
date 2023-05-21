@@ -1,6 +1,7 @@
 The Create Project has gone through many iterations. You can find all of its changelogs here:
 
 ---
+* **[Version 0.5.1 - Rise & Shine](0.5.1)**
 * **[Iteration 0.5 - Full Steam](0.5)**
   * [Patch A](0.5a)
   * [Patch B & C](0.5b-&-c)
