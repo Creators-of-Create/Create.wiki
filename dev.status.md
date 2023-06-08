@@ -1,6 +1,7 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
 We have just released version 0.5.1, which is available for 1.18.2 and 1.19.2. Go check it out!
+Up next is our port to Minecraft 1.20. It can commence once every project Create depends on is ready to go.
 
 Sadly, we cannot give out ETA's for upcoming releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
@@ -8,7 +9,7 @@ Sadly, we cannot give out ETA's for upcoming releases. We are not a game studio 
 
 | Overview | |
 | -------- | -------- |
-| 1.20.x | Will be Supported |
+| 1.20.x | In progress: waiting for dependencies |
 | 1.19.3 & 4 | Skipped |
 | 1.19.2 | Continued Support |
 | 1.18.2 | Continued Support (ends with 0.5.1x) |
