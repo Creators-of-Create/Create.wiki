@@ -9,7 +9,7 @@ Sadly, we cannot give out ETA's for upcoming releases. We are not a game studio 
 
 | Overview | |
 | -------- | -------- |
-| 1.20.x | In Progress |
+| 1.20.x | In Progress, Almost Complete |
 | 1.19.3 & 4 | Skipped |
 | 1.19.2 | Continued Support |
 | 1.18.2 | Continued Support (ends with 0.5.1x) |
