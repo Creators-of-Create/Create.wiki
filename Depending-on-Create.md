@@ -1,7 +1,7 @@
 # Depending on Create
 
-### Create version: **0.5.1.b**
-### Minecraft version: **1.18.2/1.19.2**
+### Create version: **0.5.1.c/0.5.1.d**
+### Minecraft version: **1.18.2/1.19.2/1.20.1**
 
 The information on this page describes how a developer can add a dependency on Create.
 
@@ -41,7 +41,7 @@ This type of dependency is added to the Gradle buildscript so that Gradle and yo
 
 #### Configuration
 
-Add the following code to the `repositories` block of your `build.gradle`. It defines the tterrag Maven, where Create, Flywheel, and Registrate jars are hosted.
+Add the following code to your `build.gradle` file. It defines the tterrag Maven, where Create, Flywheel, and Registrate jars are hosted.
 
 ```groovy
 repositories {
@@ -52,7 +52,7 @@ repositories {
 }
 ```
 
-Add the following code to the `dependencies` block of your `build.gradle`. It defines the Create, Flywheel, and Registrate dependencies.
+Add the following code to your `build.gradle` file. It defines the Create, Flywheel, and Registrate dependencies.
 
 ```groovy
 dependencies {
@@ -62,14 +62,14 @@ dependencies {
 }
 ```
 
-Add the following properties to your `gradle.properties`.
+Add the following properties to your `gradle.properties` file.
 
 For 1.18.2
 ```properties
 create_minecraft_version = 1.18.2
 flywheel_minecraft_version = 1.18.2
-create_version = 0.5.1.b-285
-flywheel_version = 0.6.8.a-99
+create_version = 0.5.1.c-297
+flywheel_version = 0.6.9-101
 registrate_version = MC1.18.2-1.1.3
 ```
 
@@ -77,9 +77,18 @@ For 1.19.2
 ```properties
 create_minecraft_version = 1.19.2
 flywheel_minecraft_version = 1.19.2
-create_version = 0.5.1.b-30
-flywheel_version = 0.6.8.a-14
+create_version = 0.5.1.c-36
+flywheel_version = 0.6.9-18
 registrate_version = MC1.19-1.1.5
+```
+
+For 1.20.1
+```properties
+create_minecraft_version = 1.20.1
+flywheel_minecraft_version = 1.20
+create_version = 0.5.1.d-9
+flywheel_version = 0.6.9-4
+registrate_version = MC1.20-1.3.3
 ```
 
 ---
@@ -90,15 +99,21 @@ If you have added a development environment dependency on Create, developing you
 
 #### JEI
 
-Follow the instructions on the JEI wiki [here (1.18.2)](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-to-1.18.2%5D) or [here (1.19.2)](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D).
+Follow the instructions on the JEI wiki [here (1.18.2)](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-to-1.18.2%5D) or [here (1.19.2/1.20.1)](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D).
 
-The recommended JEI version for the current release is **9.7.0.209** (1.18.2) or **11.2.0.254** (1.19.2).
+The recommended JEI version for the current release is **9.7.0.209** (1.18.2), **11.2.0.254** (1.19.2), or **15.2.0.22** (1.20.1).
 
 #### Curios
 
 Follow the instructions provided in the [README of the Curios repository](https://github.com/TheIllusiveC4/Curios#adding-to-your-project).
 
-The recommended Curios version for the current release is **5.0.7.0** (1.18.2) or **5.1.1.0** (1.19.2).
+The recommended Curios version for the current release is **5.0.7.0** (1.18.2), **5.1.1.0** (1.19.2), or **5.2.0-beta.3** (1.20.1).
+
+#### CC: Tweaked
+
+Follow the instructions provided in the [README of the CC: Tweaked repository](https://github.com/cc-tweaked/CC-Tweaked#using).
+
+The recommended CC: Tweaked version for the current release is **1.100.10** (1.18.2), **1.101.2** (1.19.2), or **1.105.0** (1.20.1).
 
 ---
 
@@ -108,13 +123,13 @@ This type of dependency is added to the `mods.toml` file so that Forge knows you
 
 #### Configuration
 
-Add the following lines to your `mods.toml`, replacing `modid` with your mod's ID. This tells Forge that your mod depends on Create. If Create is not present, or is outdated, Forge will display an error screen saying just that.
+Add the following dependency definition to your `mods.toml` file, replacing `modid` with your mod's ID. This tells Forge that your mod depends on Create. If Create is not present, or is outdated, Forge will display an error screen explaining this to the user.
 
 ```toml
 [[dependencies.modid]]
     modId="create"
     mandatory=true
-    versionRange="[0.5.1.b,)"
+    versionRange="[0.5.1.c,)"
     ordering="NONE"
     side="BOTH"
 ```
