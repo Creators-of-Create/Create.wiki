@@ -8,5 +8,5 @@ The following peripherals become available to [CC:Tweaked](https://tweaked.cc/) 
 * [[Speedometer|Speedometer (Peripheral)]]
 * [[Stressometer|Stressometer (Peripheral)]]
 
-These integrations have been kindly implemented by the user [CaelTheQuail](https://github.com/caelwarner).  
-It does not require an addon to be installed to function.
+The integrations have been kindly implemented by the user [CaelTheQuail](https://github.com/caelwarner).  
+They do not require installation of an addon to function.
