@@ -10,9 +10,10 @@ If this place isn't teaching what you were looking for, also try the following:
 ### For Users
 * [[Common Issues|Troubleshooting]]
 * [[Development Status|dev.status]]
-* [[Support Create|Supporting the Project]]
-* [[Full Changelog of past versions|Changes]]
+* [[Supporting Create|Supporting the Project]]
+* [[See Changelogs|Changes]]  
 * [[How to use Create Schematics|Create Schematics]]
+* [[Create's ComputerCraft Integration|ComputerCraft Integration]]
 
 ### For Translators
 * [Localisation Guide](https://github.com/Creators-of-Create/Create/blob/mc1.18/dev/src/main/resources/assets/create/lang/Localization%20Readme.md)
