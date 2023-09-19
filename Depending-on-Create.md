@@ -3,7 +3,7 @@
 ### Create version: **0.5.1.c/0.5.1.d**
 ### Minecraft version: **1.18.2/1.19.2/1.20.1**
 
-The information on this page describes how a developer can add a dependency on Create.
+This page describes how a mod developer can add a dependency on Create.
 
 ## Preliminary Information
 
@@ -89,6 +89,28 @@ flywheel_minecraft_version = 1.20
 create_version = 0.5.1.d-9
 flywheel_version = 0.6.9-4
 registrate_version = MC1.20-1.3.3
+```
+
+#### Mixin Refmap Remapping
+
+If you encounter errors when trying to start Minecraft from your development environment after adding a development environment dependency on Create, it is necessary to remap Create's mixin refmap. Add the following code to each Minecraft run configuration block.
+
+```groovy
+property 'mixin.env.remapRefMap', 'true'
+property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+```
+
+The following code shows a client run configuration with mixin refmap remapping and with unrelated code omitted.
+
+```groovy
+minecraft {
+    runs {
+        client {
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+        }
+    }
+}
 ```
 
 ---
