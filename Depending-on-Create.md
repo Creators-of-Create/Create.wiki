@@ -1,6 +1,6 @@
 # Depending on Create
 
-### Create version: **0.5.1.c/0.5.1.d**
+### Create version: **0.5.1.e**
 ### Minecraft version: **1.18.2/1.19.2/1.20.1**
 
 This page describes how a mod developer can add a dependency on Create.
@@ -68,8 +68,8 @@ For 1.18.2
 ```properties
 create_minecraft_version = 1.18.2
 flywheel_minecraft_version = 1.18.2
-create_version = 0.5.1.c-297
-flywheel_version = 0.6.9-101
+create_version = 0.5.1.e-318
+flywheel_version = 0.6.10-105
 registrate_version = MC1.18.2-1.1.3
 ```
 
@@ -77,17 +77,17 @@ For 1.19.2
 ```properties
 create_minecraft_version = 1.19.2
 flywheel_minecraft_version = 1.19.2
-create_version = 0.5.1.c-36
-flywheel_version = 0.6.9-18
+create_version = 0.5.1.e-44
+flywheel_version = 0.6.10-20
 registrate_version = MC1.19-1.1.5
 ```
 
 For 1.20.1
 ```properties
 create_minecraft_version = 1.20.1
-flywheel_minecraft_version = 1.20
-create_version = 0.5.1.d-9
-flywheel_version = 0.6.9-4
+flywheel_minecraft_version = 1.20.1
+create_version = 0.5.1.e-22
+flywheel_version = 0.6.10-7
 registrate_version = MC1.20-1.3.3
 ```
 
@@ -129,7 +129,7 @@ The recommended JEI version for the current release is **9.7.0.209** (1.18.2), *
 
 Follow the instructions provided in the [README of the Curios repository](https://github.com/TheIllusiveC4/Curios#adding-to-your-project).
 
-The recommended Curios version for the current release is **5.0.7.0** (1.18.2), **5.1.1.0** (1.19.2), or **5.2.0-beta.3** (1.20.1).
+The recommended Curios version for the current release is **5.0.7.0** (1.18.2), **5.1.4.1** (1.19.2), or **5.3.1** (1.20.1).
 
 #### CC: Tweaked
 
@@ -151,7 +151,7 @@ Add the following dependency definition to your `mods.toml` file, replacing `mod
 [[dependencies.modid]]
     modId="create"
     mandatory=true
-    versionRange="[0.5.1.c,)"
+    versionRange="[0.5.1.e,)"
     ordering="NONE"
     side="BOTH"
 ```
