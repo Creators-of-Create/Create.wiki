@@ -4,6 +4,7 @@ The Create Project has gone through many iterations. You can find all of its cha
 * **[Version 0.5.1 - Rise & Shine](0.5.1)**
   * [Patch B](0.5.1b)
   * [Patch C & D](0.5.1c)
+  * [Patch E](0.5.1e)
 * **[Iteration 0.5 - Full Steam](0.5)**
   * [Patch A](0.5a)
   * [Patch B & C](0.5b-&-c)
