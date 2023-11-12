@@ -1,6 +1,8 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-We have just ported Create to 1.20.1, which is now available to download. Go check it out!
+We are currently working on features for Create 0.6 on 1.20.1, stay tuned for updates!
+
+A 1.20.2 release may be skipped in favor of versions Mojang will have released soon after.
 
 Sadly, we cannot give out ETA's for future releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
@@ -8,10 +10,11 @@ Sadly, we cannot give out ETA's for future releases. We are not a game studio an
 
 | Overview | |
 | -------- | -------- |
+| 1.20.2 | Not yet supported |
 | 1.20.1 | Continued Support |
 | 1.19.3 & 4 | Skipped |
-| 1.19.2 | Continued Support |
-| 1.18.2 | Continued Support (ends with 0.5.1x) |
+| 1.19.2 | Continued Support (ends before 0.6) |
+| 1.18.2 | Continued Support (ends before 0.6) |
 | 1.17 | Skipped |
 | 1.16.5 | Available (0.3.2) |
 | 1.15.2 | Available (0.3.1) |
