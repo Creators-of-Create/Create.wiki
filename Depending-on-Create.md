@@ -1,6 +1,6 @@
 # Depending on Create
 
-### Create version: **0.5.1.e**
+### Create version: **0.5.1.f**
 ### Minecraft version: **1.18.2/1.19.2/1.20.1**
 
 This page describes how a mod developer can add a dependency on Create.
@@ -68,7 +68,7 @@ For 1.18.2
 ```properties
 create_minecraft_version = 1.18.2
 flywheel_minecraft_version = 1.18.2
-create_version = 0.5.1.e-318
+create_version = 0.5.1.f-332
 flywheel_version = 0.6.10-105
 registrate_version = MC1.18.2-1.1.3
 ```
@@ -77,7 +77,7 @@ For 1.19.2
 ```properties
 create_minecraft_version = 1.19.2
 flywheel_minecraft_version = 1.19.2
-create_version = 0.5.1.e-44
+create_version = 0.5.1.f-46
 flywheel_version = 0.6.10-20
 registrate_version = MC1.19-1.1.5
 ```
@@ -86,7 +86,7 @@ For 1.20.1
 ```properties
 create_minecraft_version = 1.20.1
 flywheel_minecraft_version = 1.20.1
-create_version = 0.5.1.e-22
+create_version = 0.5.1.f-26
 flywheel_version = 0.6.10-7
 registrate_version = MC1.20-1.3.3
 ```
@@ -151,7 +151,7 @@ Add the following dependency definition to your `mods.toml` file, replacing `mod
 [[dependencies.modid]]
     modId="create"
     mandatory=true
-    versionRange="[0.5.1.e,)"
+    versionRange="[0.5.1.f,)"
     ordering="NONE"
     side="BOTH"
 ```
