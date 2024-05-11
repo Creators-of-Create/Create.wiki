@@ -8,10 +8,11 @@ Sadly, we cannot give out ETA's for future releases. We are not a game studio an
 
 | Overview | |
 | -------- | -------- |
+| 1.20.6 | Not Currently Supported |
 | 1.20.4 | In Progress |
 | 1.20.2 & 3 | Skipped |
 | 1.20.1 | Continued Support |
-| 1.19.3 & 4 | Skipped |
+| 1.19.4 | Skipped |
 | 1.19.2 | Continued Support (ends before 0.5.2) |
 | 1.18.2 | Continued Support (ends before 0.5.2) |
 | 1.17 | Skipped |
