@@ -1,6 +1,6 @@
 Welcome! This is the page about our current development status and goals, mostly in regards to mod versions and supported versions of the game.
 
-We are currently working on a port to NeoForge 1.20.4 and new features for Create 0.6; stay tuned for updates!
+We are currently working on a port to NeoForge 1.21 and new features for Create 0.6; stay tuned for updates!
 
 Sadly, we cannot give out ETA's for future releases. We are not a game studio and progress on this project depends on many unpredictable factors. Additionally, Specific dates result in a lot more pressure than you might think, and the last thing we want is to give up on making features perfect for you just so it can be ready in time.
 
@@ -8,9 +8,8 @@ Sadly, we cannot give out ETA's for future releases. We are not a game studio an
 
 | Overview | |
 | -------- | -------- |
-| 1.20.6 | Not Currently Supported |
-| 1.20.4 | In Progress |
-| 1.20.2 & 3 | Skipped |
+| 1.21 | In Progress |
+| 1.20.2 - 1.20.6 | Skipped |
 | 1.20.1 | Continued Support |
 | 1.19.4 | Skipped |
 | 1.19.2 | Continued Support (ends before 0.5.2) |
