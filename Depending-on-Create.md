@@ -68,8 +68,8 @@ For 1.18.2
 ```properties
 create_minecraft_version = 1.18.2
 flywheel_minecraft_version = 1.18.2
-create_version = 0.5.1.f-332
-flywheel_version = 0.6.10-105
+create_version = 0.5.1.g-426
+flywheel_version = 0.6.11-107
 registrate_version = MC1.18.2-1.1.3
 ```
 
@@ -77,8 +77,8 @@ For 1.19.2
 ```properties
 create_minecraft_version = 1.19.2
 flywheel_minecraft_version = 1.19.2
-create_version = 0.5.1.f-46
-flywheel_version = 0.6.10-20
+create_version = 0.5.1.g-57
+flywheel_version = 0.6.11-22
 registrate_version = MC1.19-1.1.5
 ```
 
@@ -86,8 +86,8 @@ For 1.20.1
 ```properties
 create_minecraft_version = 1.20.1
 flywheel_minecraft_version = 1.20.1
-create_version = 0.5.1.f-26
-flywheel_version = 0.6.10-7
+create_version = 0.5.1.g-47
+flywheel_version = 0.6.11-13
 registrate_version = MC1.20-1.3.3
 ```
 
