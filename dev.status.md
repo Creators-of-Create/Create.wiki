@@ -19,9 +19,6 @@ Sadly, we cannot give out ETA's for future releases. We are not a game studio an
 | 1.15.2 | Available (0.3.1) |
 | 1.14.4 | Available (0.2.3) |
 
-Create will never be available for versions prior to Minecraft 1.14. It is not feasible for our team to spend months on outdated and unsupported versions of Minecraft Forge. 
-Thank you for understanding.
-
 ### Fabric Loader
 _Supported_  
 
