@@ -1,6 +1,6 @@
 # Depending on Create
 
-### Create version: **0.5.1.i**
+### Create version: **0.5.1.i** (j on 1.20.1)
 ### Minecraft version: **1.18.2/1.19.2/1.20.1**
 
 This page describes how a mod developer can add a dependency on Create.
