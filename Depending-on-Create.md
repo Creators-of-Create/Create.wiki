@@ -64,6 +64,19 @@ dependencies {
 
 Add the following properties to your `gradle.properties` file.
 
+For 1.20.1
+```properties
+create_minecraft_version = 1.20.1
+flywheel_minecraft_version = 1.20.1
+create_version = 0.5.1.j-55
+flywheel_version = 0.6.11-13
+registrate_version = MC1.20-1.3.3
+```
+
+<details>
+
+<summary>1.18 & 1.19</summary>
+
 For 1.18.2
 ```properties
 create_minecraft_version = 1.18.2
@@ -82,14 +95,7 @@ flywheel_version = 0.6.11-22
 registrate_version = MC1.19-1.1.5
 ```
 
-For 1.20.1
-```properties
-create_minecraft_version = 1.20.1
-flywheel_minecraft_version = 1.20.1
-create_version = 0.5.1.j-55
-flywheel_version = 0.6.11-13
-registrate_version = MC1.20-1.3.3
-```
+</details>
 
 #### Mixin Refmap Remapping
 
