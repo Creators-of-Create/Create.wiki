@@ -8,7 +8,8 @@ Sadly, we cannot give out ETA's for future releases. We are not a game studio an
 
 | Overview | |
 | -------- | -------- |
-| 1.21 | In Progress |
+| 1.21.2+ | Waiting on 1.21.1 Port |
+| 1.21.1 | In Progress |
 | 1.20.2 - 1.20.6 | Skipped |
 | 1.20.1 | Continued Support |
 | 1.19.4 | Skipped |
