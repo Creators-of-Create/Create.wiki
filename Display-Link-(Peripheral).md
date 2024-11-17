@@ -31,8 +31,8 @@ Gets the current cursor position.
 Gets the size of the connected display target.
 
 **Returns**
-- `number` The width of the display.
 - `number` The height of the display.
+- `number` The width of the display.
 
 ---
 ### `isColor()`
