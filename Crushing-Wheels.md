@@ -9,7 +9,7 @@ Crushing Wheels can be created through the following methods:
 | <img src="https://i.imgur.com/WGPMfY9.png" width="250"> | **[Mechanical Crafting](Mechanical-Crafter):**<br>16 [[Andesite Alloy]]<br>4 Wooden Planks (any type)<br> 1 Stone Variant (any type) | 2 Crushing Wheels |
 
 ## Usage
-Crushing wheels apply crushing recipes to items inputted from the top. They can also kill players and mods that get pulled between them.
+Crushing wheels apply crushing recipes to items inputted from the top. They can also kill players and mobs that get pulled between them.
 
 ### Crushing Recipes
 Note: recipes marked with an asterisk are not millstone compatible.
