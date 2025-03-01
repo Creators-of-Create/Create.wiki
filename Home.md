@@ -1,4 +1,6 @@
-Welcome to the Create wiki!
+We've moved the wiki over to https://wiki.createmod.net/.
+
+<!--Welcome to the Create wiki!
 Our documentation mostly covers organisational info as well as some insights for addon and pack developers. Enjoy!
 
 If this place isn't teaching what you were looking for, also try the following:
@@ -24,4 +26,4 @@ If this place isn't teaching what you were looking for, also try the following:
 * [[API Reference]]
 
 
-<br><br>
+<br><br>-->
