@@ -1,4 +1,4 @@
-We've moved the wiki over to https://wiki.createmod.net/.
+# We've moved the wiki over to https://wiki.createmod.net/.
 
 <!--Welcome to the Create wiki!
 Our documentation mostly covers organisational info as well as some insights for addon and pack developers. Enjoy!
